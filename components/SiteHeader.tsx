@@ -1,3 +1,6 @@
+"use client";
+
+import { useState } from "react";
 import Link from "next/link";
 import { ChevronDown, Phone, Truck } from "lucide-react";
 import { navigation, site } from "@/content/site";
@@ -10,6 +13,8 @@ const inverterTypes = [
 ];
 
 export function SiteHeader() {
+  const [menuOpen, setMenuOpen] = useState(false);
+
   return (
     <header className="sticky top-0 z-40">
       <div className="hidden border-b border-line bg-paper sm:block">
@@ -95,12 +100,22 @@ export function SiteHeader() {
               <Phone className="h-4.5 w-4.5" aria-hidden="true" />
             </a>
 
-            <details className="group relative lg:hidden">
-              <summary className="flex h-11 cursor-pointer list-none items-center gap-1.5 rounded-xl border border-line-strong px-3 text-sm font-bold text-ink [&::-webkit-details-marker]:hidden">
+            <div className="group relative lg:hidden">
+              <button
+                type="button"
+                onClick={() => setMenuOpen((open) => !open)}
+                aria-expanded={menuOpen}
+                className="flex h-11 cursor-pointer list-none items-center gap-1.5 rounded-xl border border-line-strong px-3 text-sm font-bold text-ink"
+              >
                 منو
-                <ChevronDown className="h-4 w-4 transition-transform duration-200 group-open:rotate-180" aria-hidden="true" />
-              </summary>
-              <div className="absolute end-0 top-[calc(100%+0.6rem)] z-50 w-[min(19rem,calc(100vw-2.5rem))] rounded-2xl border border-line bg-canvas p-2 shadow-[var(--shadow-plinth)] group-open:block">
+                <ChevronDown
+                  className={`h-4 w-4 transition-transform duration-200 ${menuOpen ? "rotate-180" : ""}`}
+                  aria-hidden="true"
+                />
+              </button>
+              <div
+                className={`absolute end-0 top-[calc(100%+0.6rem)] z-50 w-[min(19rem,calc(100vw-2.5rem))] rounded-2xl border border-line bg-canvas p-2 shadow-[var(--shadow-plinth)] ${menuOpen ? "block" : "hidden"}`}
+              >
                 <p className="px-3 pb-2 pt-1 text-2xs font-semibold tracking-wide text-muted-soft">
                   دسته‌بندی محصولات
                 </p>
@@ -109,6 +124,7 @@ export function SiteHeader() {
                     <li key={item.href}>
                       <Link
                         href={item.href}
+                        onClick={() => setMenuOpen(false)}
                         className="flex min-h-11 items-center rounded-lg px-3 text-sm font-semibold text-ink hover:bg-paper hover:text-accent"
                       >
                         {item.label}
@@ -118,13 +134,14 @@ export function SiteHeader() {
                 </ul>
                 <a
                   href={`tel:${site.phone}`}
+                  onClick={() => setMenuOpen(false)}
                   className="btn btn-primary mt-2 w-full"
                 >
                   <Phone className="h-4 w-4" aria-hidden="true" />
                   مشاوره خرید: <span className="num">{site.phoneDisplay}</span>
                 </a>
               </div>
-            </details>
+            </div>
           </div>
         </div>
       </div>
