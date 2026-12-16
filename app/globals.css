@@ -215,6 +215,13 @@
     letter-spacing: 0;
   }
 
+  .phone {
+    direction: ltr;
+    unicode-bidi: isolate;
+    font-variant-numeric: tabular-nums;
+    letter-spacing: 0;
+  }
+
   .rule-list > * + * {
     border-top: 1px solid var(--color-line);
   }

@@ -1,8 +1,9 @@
 import Link from "next/link";
-import { ArrowLeft, Mail, MapPin, Phone } from "lucide-react";
+import { ArrowLeft, Mail, MapPin, MessagesSquare, Phone } from "lucide-react";
 import { site } from "@/content/site";
 import { brands } from "@/lib/catalog";
 import { Logo } from "@/components/Logo";
+import { SocialLinks } from "@/components/SocialLinks";
 
 const productLinks = [
   { href: "/inverter", label: "همه اینورترها" },
@@ -34,10 +35,21 @@ export function SiteFooter() {
             توان و نوع سیستم را با هم چک می‌کنیم؛ مشاوره پیش از خرید رایگان است.
           </p>
         </div>
-        <a href={`tel:${site.phone}`} className="btn btn-primary shrink-0">
-          <Phone className="h-4 w-4" aria-hidden="true" />
-          <span className="num">{site.phoneDisplay}</span>
-        </a>
+        <div className="flex shrink-0 flex-col gap-2 sm:flex-row sm:items-center">
+          <a
+            href={site.bale}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="btn btn-primary shrink-0"
+          >
+            <MessagesSquare className="h-4 w-4" aria-hidden="true" />
+            مشاورهٔ رایگان در بله
+          </a>
+          <a href={`tel:${site.phone}`} className="btn btn-outline shrink-0">
+            <Phone className="h-4 w-4 text-accent" aria-hidden="true" />
+            <span className="phone">{site.phoneDisplay}</span>
+          </a>
+        </div>
       </div>
 
       <div className="border-t border-line">
@@ -50,7 +62,7 @@ export function SiteFooter() {
             <div className="space-y-2.5 text-sm leading-6 text-muted">
               <a href={`tel:${site.phone}`} className="flex items-center gap-2 hover:text-accent">
                 <Phone className="h-4 w-4 shrink-0" aria-hidden="true" />
-                <span className="num">{site.phoneDisplay}</span>
+                <span className="phone">{site.phoneDisplay}</span>
               </a>
               <a href={`mailto:${site.email}`} className="flex items-center gap-2 hover:text-accent">
                 <Mail className="h-4 w-4 shrink-0" aria-hidden="true" />
@@ -60,6 +72,12 @@ export function SiteFooter() {
                 <MapPin className="mt-1 h-4 w-4 shrink-0" aria-hidden="true" />
                 <span>{site.address.street}، {site.address.city}</span>
               </p>
+            </div>
+            <div>
+              <p className="mb-2 text-2xs font-semibold tracking-[0.1em] text-muted-soft">
+                مشاورهٔ آنلاین
+              </p>
+              <SocialLinks />
             </div>
           </div>
 

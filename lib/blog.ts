@@ -1,6 +1,11 @@
 import { blogArticles, type BlogArticle } from "@/content/blog";
+import { getBlogImage, type BlogImage } from "@/content/blog-images";
 
-export type { BlogArticle };
+export type { BlogArticle, BlogImage };
+
+export function getArticleImage(slug: string): BlogImage | undefined {
+  return getBlogImage(slug);
+}
 
 export function getArticle(slug: string): BlogArticle | undefined {
   return blogArticles.find((article) => article.slug === slug);

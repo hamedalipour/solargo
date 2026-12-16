@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { ChevronDown, Phone } from "lucide-react";
+import { ChevronDown, MessagesSquare } from "lucide-react";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { PageHeader } from "@/components/PageHeader";
 import { site } from "@/content/site";
@@ -71,11 +71,11 @@ export default function FaqPage() {
       <PageHeader
         eyebrow={`${faqs.length} سوال پرتکرار`}
         title="سوالات متداول"
-        lede="پاسخ کوتاه و دقیق به سوال‌هایی که بیشترین تماس را می‌سازند. اگر جواب سوالت نبود، تلفنی بپرس."
+        lede="پاسخ کوتاه و دقیق به سوال‌هایی که بیشترین تماس را می‌سازند. اگر جواب سوالت نبود، در بله بپرس."
         aside={
-          <a href={`tel:${site.phone}`} className="btn btn-outline">
-            <Phone className="h-4 w-4 text-accent" aria-hidden="true" />
-            <span className="num">{site.phoneDisplay}</span>
+          <a href={site.bale} target="_blank" rel="noopener noreferrer" className="btn btn-primary">
+            <MessagesSquare className="h-4 w-4" aria-hidden="true" />
+            مشاورهٔ رایگان در بله
           </a>
         }
       />

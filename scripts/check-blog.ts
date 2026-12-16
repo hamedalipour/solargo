@@ -1,4 +1,7 @@
+import fs from "node:fs";
+import path from "node:path";
 import { blogArticles } from "@/content/blog";
+import { getBlogImage } from "@/content/blog-images";
 import { products } from "@/lib/catalog";
 
 const productSlugs = new Set(products.map((product) => product.slug));
@@ -35,9 +38,32 @@ for (const article of blogArticles) {
       console.error(`✗ ${article.slug}: محصول مرتبط «${productSlug}» در کاتالوگ نیست`);
     }
   }
+
+  const image = getBlogImage(article.slug);
+  if (!image) {
+    failed = true;
+    console.error(`✗ ${article.slug}: عکس شاخص ندارد`);
+  } else {
+    if (image.alt.trim().length < 25) {
+      failed = true;
+      console.error(`✗ ${article.slug}: متن جایگزین عکس کوتاه است`);
+    }
+    if (!image.caption.trim() || !image.credit.trim()) {
+      failed = true;
+      console.error(`✗ ${article.slug}: عنوان یا اعتبار عکس کامل نیست`);
+    }
+    if (!(image.width > 0 && image.height > 0)) {
+      failed = true;
+      console.error(`✗ ${article.slug}: ابعاد عکس نامعتبر است`);
+    }
+    if (!fs.existsSync(path.join(process.cwd(), "public", image.src))) {
+      failed = true;
+      console.error(`✗ ${article.slug}: فایل عکس «${image.src}» وجود ندارد`);
+    }
+  }
 }
 
-console.log(`وبلاگ: ${blogArticles.length} مقاله با ${seen.size} اسلاگ یکتا`);
+console.log(`وبلاگ: ${blogArticles.length} مقاله با ${seen.size} اسلاگ یکتا و عکس شاخص معتبر`);
 
 if (failed) {
   process.exitCode = 1;

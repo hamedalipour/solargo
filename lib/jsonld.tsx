@@ -1,4 +1,5 @@
 import { site } from "@/content/site";
+import { getBlogImage, type BlogImage } from "@/content/blog-images";
 import { brandName } from "@/lib/catalog";
 import type { Product } from "@/lib/catalog/schema";
 import { absoluteUrl } from "@/lib/seo";
@@ -18,6 +19,7 @@ export function organizationJsonLd(): JsonLdNode {
     description: site.description,
     telephone: site.phone,
     email: site.email,
+    sameAs: [site.telegram, site.whatsapp, site.bale],
     address: {
       "@type": "PostalAddress",
       streetAddress: site.address.street,
@@ -134,7 +136,21 @@ export type ArticleMeta = {
   updatedAt: string;
 };
 
-export function blogPostingJsonLd(article: ArticleMeta): JsonLdNode {
+function blogImageObject(image: BlogImage): JsonLdNode {
+  return {
+    "@type": "ImageObject",
+    url: absoluteUrl(image.src),
+    contentUrl: absoluteUrl(image.src),
+    width: image.width,
+    height: image.height,
+    caption: image.caption,
+    description: image.alt,
+    creditText: image.credit,
+  };
+}
+
+export function blogPostingJsonLd(article: ArticleMeta, image?: BlogImage): JsonLdNode {
+  const articleImage = image ?? getBlogImage(article.slug);
   return {
     "@context": "https://schema.org",
     "@type": "BlogPosting",
@@ -148,7 +164,12 @@ export function blogPostingJsonLd(article: ArticleMeta): JsonLdNode {
     dateModified: article.updatedAt,
     author: { "@id": `${absoluteUrl("/")}#organization` },
     publisher: { "@id": `${absoluteUrl("/")}#organization` },
-    image: absoluteUrl("/opengraph-image"),
+    ...(articleImage
+      ? {
+          image: blogImageObject(articleImage),
+          thumbnailUrl: absoluteUrl(articleImage.src),
+        }
+      : { image: absoluteUrl("/opengraph-image") }),
   };
 }
 
@@ -161,13 +182,17 @@ export function blogListJsonLd(articles: ArticleMeta[]): JsonLdNode {
     url: absoluteUrl("/blog"),
     inLanguage: "fa-IR",
     publisher: { "@id": `${absoluteUrl("/")}#organization` },
-    blogPost: articles.map((article) => ({
-      "@type": "BlogPosting",
-      headline: article.title,
-      url: absoluteUrl(`/blog/${article.slug}`),
-      datePublished: article.publishedAt,
-      dateModified: article.updatedAt,
-    })),
+    blogPost: articles.map((article) => {
+      const image = getBlogImage(article.slug);
+      return {
+        "@type": "BlogPosting",
+        headline: article.title,
+        url: absoluteUrl(`/blog/${article.slug}`),
+        datePublished: article.publishedAt,
+        dateModified: article.updatedAt,
+        ...(image ? { image: blogImageObject(image) } : {}),
+      };
+    }),
   };
 }
 

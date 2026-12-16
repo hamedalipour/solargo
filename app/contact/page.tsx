@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { Clock, Mail, MapPin, MessageCircle, Phone } from "lucide-react";
+import { Clock, Mail, MapPin, MessageCircle, MessagesSquare, Phone, Send } from "lucide-react";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { PageHeader } from "@/components/PageHeader";
 import { site } from "@/content/site";
@@ -8,7 +8,7 @@ import { pageMetadata } from "@/lib/seo";
 
 export const metadata = pageMetadata({
   title: "تماس با Solar Go؛ مشاوره خرید اینورتر خورشیدی",
-  description: `تلفن، واتساپ، ایمیل و آدرس ${site.name}. مشاوره فنی رایگان پیش از خرید اینورتر، باتری و پنل خورشیدی. ${site.hours}.`,
+  description: `تلفن، واتساپ، تلگرام، بله، ایمیل و آدرس ${site.name}. مشاوره فنی رایگان پیش از خرید اینورتر، باتری و پنل خورشیدی. ${site.hours}.`,
   path: "/contact",
 });
 
@@ -41,6 +41,24 @@ export default function ContactPage() {
       numeric: false,
     },
     {
+      href: site.telegram,
+      icon: Send,
+      label: "تلگرام",
+      value: "@solargo",
+      note: "ارسال پیام و مشخصات سیستم",
+      external: true,
+      numeric: false,
+    },
+    {
+      href: site.bale,
+      icon: MessagesSquare,
+      label: "بله — مشاورهٔ رایگان",
+      value: site.phoneDisplay,
+      note: "گفتگوی مستقیم با کارشناس در بله",
+      external: true,
+      numeric: true,
+    },
+    {
       href: `mailto:${site.email}`,
       icon: Mail,
       label: "ایمیل",
@@ -68,11 +86,11 @@ export default function ContactPage() {
       <PageHeader
         eyebrow="پاسخ در ساعات کاری"
         title={`تماس با ${site.name}`}
-        lede="برای انتخاب توان اینورتر، بررسی سازگاری باتری یا استعلام قیمت روز تماس بگیرید. اگر لیست لوازم خانه را آماده داشته باشید، مشاوره سریع‌تر انجام می‌شود."
+        lede="برای مشاورهٔ رایگان در بله، تلگرام یا واتساپ پیام بدهید؛ برای انتخاب توان اینورتر، بررسی سازگاری باتری یا استعلام قیمت روز هم می‌توانید تماس بگیرید. اگر لیست لوازم خانه را آماده داشته باشید، مشاوره سریع‌تر انجام می‌شود."
         aside={
-          <a href={`tel:${site.phone}`} className="btn btn-primary">
-            <Phone className="h-4 w-4" aria-hidden="true" />
-            <span className="num">{site.phoneDisplay}</span>
+          <a href={site.bale} target="_blank" rel="noopener noreferrer" className="btn btn-primary">
+            <MessagesSquare className="h-4 w-4" aria-hidden="true" />
+            مشاورهٔ رایگان در بله
           </a>
         }
       />

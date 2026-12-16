@@ -2,9 +2,10 @@
 
 import { useState } from "react";
 import Link from "next/link";
-import { ChevronDown, Phone, Truck } from "lucide-react";
+import { ChevronDown, MessagesSquare, Phone, Truck } from "lucide-react";
 import { navigation, site } from "@/content/site";
 import { Logo } from "@/components/Logo";
+import { SocialLinks } from "@/components/SocialLinks";
 
 const inverterTypes = [
   { href: "/inverter/hybrid", label: "هیبریدی" },
@@ -23,12 +24,13 @@ export function SiteHeader() {
             <Truck className="h-3.5 w-3.5 text-accent" aria-hidden="true" />
             موجود در انبار تهران · ارسال به سراسر ایران
           </p>
-          <p className="flex items-center gap-4">
-            <span>{site.hours}</span>
-            <a href={`tel:${site.phone}`} className="num font-semibold text-ink hover:text-accent">
+          <div className="flex items-center gap-3">
+            <span className="hidden md:inline">{site.hours}</span>
+            <SocialLinks variant="icons" />
+            <a href={`tel:${site.phone}`} className="phone font-semibold text-ink hover:text-accent">
               {site.phoneDisplay}
             </a>
-          </p>
+          </div>
         </div>
       </div>
 
@@ -90,7 +92,7 @@ export function SiteHeader() {
               aria-label={`تماس تلفنی: ${site.phoneDisplay}`}
             >
               <Phone className="h-4 w-4 shrink-0" aria-hidden="true" />
-              <span className="num">{site.phoneDisplay}</span>
+              <span className="phone">{site.phoneDisplay}</span>
             </a>
             <a
               href={`tel:${site.phone}`}
@@ -132,13 +134,21 @@ export function SiteHeader() {
                     </li>
                   ))}
                 </ul>
+                <div className="mt-3 border-t border-line pt-3">
+                  <p className="px-3 pb-2 text-2xs font-semibold tracking-wide text-muted-soft">
+                    مشاورهٔ آنلاین
+                  </p>
+                  <SocialLinks className="px-3" />
+                </div>
                 <a
-                  href={`tel:${site.phone}`}
+                  href={site.bale}
+                  target="_blank"
+                  rel="noopener noreferrer"
                   onClick={() => setMenuOpen(false)}
-                  className="btn btn-primary mt-2 w-full"
+                  className="btn btn-primary mt-3 w-full"
                 >
-                  <Phone className="h-4 w-4" aria-hidden="true" />
-                  مشاوره خرید: <span className="num">{site.phoneDisplay}</span>
+                  <MessagesSquare className="h-4 w-4" aria-hidden="true" />
+                  مشاورهٔ رایگان در بله
                 </a>
               </div>
             </div>

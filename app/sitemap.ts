@@ -1,5 +1,6 @@
 import type { MetadataRoute } from "next";
 import { blogArticles } from "@/content/blog";
+import { blogImages, getBlogImage } from "@/content/blog-images";
 import { brands, products } from "@/lib/catalog";
 import { absoluteUrl } from "@/lib/seo";
 
@@ -29,6 +30,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
       lastModified: now,
       changeFrequency: page.changeFrequency,
       priority: page.priority,
+      ...(page.path === "/blog"
+        ? { images: Object.values(blogImages).map((image) => absoluteUrl(image.src)) }
+        : {}),
     })),
     ...products.map((product) => ({
       url: absoluteUrl(`/product/${product.slug}`),
@@ -36,12 +40,16 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "weekly" as const,
       priority: 0.7,
     })),
-    ...blogArticles.map((article) => ({
-      url: absoluteUrl(`/blog/${article.slug}`),
-      lastModified: new Date(`${article.updatedAt}T00:00:00Z`),
-      changeFrequency: "monthly" as const,
-      priority: 0.6,
-    })),
+    ...blogArticles.map((article) => {
+      const image = getBlogImage(article.slug);
+      return {
+        url: absoluteUrl(`/blog/${article.slug}`),
+        lastModified: new Date(`${article.updatedAt}T00:00:00Z`),
+        changeFrequency: "monthly" as const,
+        priority: 0.6,
+        ...(image ? { images: [absoluteUrl(image.src)] } : {}),
+      };
+    }),
     ...brands.map((brand) => ({
       url: absoluteUrl(`/brand/${brand.slug}`),
       lastModified: now,

@@ -1,9 +1,10 @@
+import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { ArrowLeft, Clock, Phone } from "lucide-react";
+import { ArrowLeft, Clock, MessagesSquare, Phone } from "lucide-react";
 import { Breadcrumbs, type BreadcrumbItem } from "@/components/Breadcrumbs";
 import { PageHeader } from "@/components/PageHeader";
-import { getArticle, latestArticles, relatedArticles } from "@/lib/blog";
+import { getArticle, getArticleImage, latestArticles, relatedArticles } from "@/lib/blog";
 import { getProduct } from "@/lib/catalog";
 import { formatDate, formatNumber, formatToman } from "@/lib/format";
 import { blogPostingJsonLd, breadcrumbJsonLd, JsonLd } from "@/lib/jsonld";
@@ -20,11 +21,23 @@ export async function generateMetadata({ params }: Params) {
   const { slug } = await params;
   const article = getArticle(slug);
   if (!article) return {};
+  const image = getArticleImage(article.slug);
   return pageMetadata({
     title: `${article.title} | ${site.name}`,
     description: article.description,
     path: `/blog/${article.slug}`,
     type: "article",
+    keywords: article.keywords,
+    ...(image
+      ? {
+          image: {
+            url: image.src,
+            alt: image.alt,
+            width: image.width,
+            height: image.height,
+          },
+        }
+      : {}),
   });
 }
 
@@ -33,6 +46,7 @@ export default async function ArticlePage({ params }: Params) {
   const article = getArticle(slug);
   if (!article) notFound();
 
+  const image = getArticleImage(article.slug);
   const related = relatedArticles(article);
   const relatedProductItems = article.relatedProducts
     .map((productSlug) => getProduct(productSlug))
@@ -46,7 +60,7 @@ export default async function ArticlePage({ params }: Params) {
 
   return (
     <div className="container-page py-8 md:py-10">
-      <JsonLd data={[breadcrumbJsonLd(breadcrumbs), blogPostingJsonLd(article)]} />
+      <JsonLd data={[breadcrumbJsonLd(breadcrumbs), blogPostingJsonLd(article, image)]} />
       <Breadcrumbs items={breadcrumbs} />
 
       <PageHeader
@@ -67,6 +81,28 @@ export default async function ArticlePage({ params }: Params) {
           </div>
         }
       />
+
+      {image ? (
+        <figure className="mx-auto mt-8 max-w-4xl">
+          <div className="relative aspect-[16/9] overflow-hidden rounded-[var(--radius-card)] border border-line bg-paper">
+            <Image
+              src={image.src}
+              alt={image.alt}
+              fill
+              loading="eager"
+              fetchPriority="high"
+              className="object-cover"
+              sizes="(max-width: 1024px) 100vw, 896px"
+            />
+          </div>
+          <figcaption className="mt-2 flex flex-wrap justify-between gap-x-4 gap-y-1 text-2xs text-muted">
+            <span>{image.caption}</span>
+            <span dir="ltr" className="text-muted-soft">
+              {image.credit}
+            </span>
+          </figcaption>
+        </figure>
+      ) : null}
 
       <div className="mt-10 grid gap-12 lg:grid-cols-[minmax(0,1fr)_280px]">
         <article className="max-w-3xl">
@@ -125,13 +161,25 @@ export default async function ArticlePage({ params }: Params) {
           ) : null}
 
           <div className="rounded-[var(--radius-card)] border border-line p-5">
-            <h2 className="text-sm font-extrabold text-heading">مطمئن‌ترین راه: تماس</h2>
+            <h2 className="text-sm font-extrabold text-heading">مطمئن‌ترین راه: مشاورهٔ رایگان</h2>
             <p className="mt-2 text-xs leading-6 text-muted">
-              مدل پیشنهادی و برآورد هزینه را همان تماس اول می‌گیری؛ بدون تعهد.
+              مدل پیشنهادی و برآورد هزینه را همان گفتگوی اول در بله می‌گیری؛ بدون تعهد.
             </p>
-            <a href={`tel:${site.phone}`} className="btn btn-primary mt-4 w-full justify-center">
-              <Phone className="h-4 w-4" aria-hidden="true" />
-              <span className="num">{site.phoneDisplay}</span>
+            <a
+              href={site.bale}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="btn btn-primary mt-4 w-full justify-center"
+            >
+              <MessagesSquare className="h-4 w-4" aria-hidden="true" />
+              مشاورهٔ رایگان در بله
+            </a>
+            <a
+              href={`tel:${site.phone}`}
+              className="mt-3 flex items-center justify-center gap-2 text-xs font-semibold text-muted hover:text-accent"
+            >
+              <Phone className="h-3.5 w-3.5" aria-hidden="true" />
+              یا تماس: <span className="phone">{site.phoneDisplay}</span>
             </a>
           </div>
         </aside>

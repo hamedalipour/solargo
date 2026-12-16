@@ -1,6 +1,6 @@
 import Link from "next/link";
 import Image from "next/image";
-import { ArrowLeft, Check, Phone, ShieldCheck, Sun, Truck } from "lucide-react";
+import { ArrowLeft, Check, MessagesSquare, ShieldCheck, Sun, Truck } from "lucide-react";
 import { ProductGrid } from "@/components/ProductCard";
 import { site } from "@/content/site";
 import {
@@ -45,7 +45,7 @@ const shelves = [
     href: "/inverter",
     index: "۰۱",
     title: "اینورتر خورشیدی",
-    note: "هیبریدی، آنگرید و آفگرید از ۳ تا ۱۰۰ کیلووات",
+    note: "هیبریدی، آنگرید و آفگرید از ۳ تا ۳۵۰ کیلووات",
     image: {
       src: "/products/growatt-wit-15k-hu.webp",
       alt: "اینورتر هیبریدی گرووات WIT 15K-HU",
@@ -117,9 +117,14 @@ export default function HomePage() {
                 خرید و استعلام قیمت
                 <ArrowLeft className="h-4 w-4" aria-hidden="true" />
               </Link>
-              <a href={`tel:${site.phone}`} className="btn btn-outline">
-                <Phone className="h-4 w-4 text-accent" aria-hidden="true" />
-                مشاورهٔ تلفنی
+              <a
+                href={site.bale}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="btn btn-outline"
+              >
+                <MessagesSquare className="h-4 w-4 text-accent" aria-hidden="true" />
+                مشاورهٔ رایگان در بله
               </a>
             </div>
 
@@ -352,27 +357,44 @@ export default function HomePage() {
                   href: "/shipping",
                 },
                 {
-                  icon: Phone,
+                  icon: MessagesSquare,
                   title: "مشاورهٔ فنی پیش از خرید",
-                  text: "مدل را بر اساس بار واقعی خانه پیشنهاد می‌دهیم؛ مشاوره رایگان است.",
-                  href: "/contact",
+                  text: "مدل را بر اساس بار واقعی خانه پیشنهاد می‌دهیم؛ مشاوره در بله رایگان است.",
+                  href: site.bale,
+                  external: true,
                 },
               ].map((item) => {
                 const Icon = item.icon;
+                const content = (
+                  <>
+                    <span className="mt-0.5 grid h-9 w-9 shrink-0 place-items-center rounded-full bg-accent-soft text-accent">
+                      <Icon className="h-4 w-4" aria-hidden="true" />
+                    </span>
+                    <span>
+                      <span className="flex items-center gap-1.5 text-sm font-bold text-heading group-hover:text-accent">
+                        {item.title}
+                        <ArrowLeft className="h-3.5 w-3.5 opacity-0 transition-opacity group-hover:opacity-100" aria-hidden="true" />
+                      </span>
+                      <span className="mt-1 block text-sm leading-7 text-muted">{item.text}</span>
+                    </span>
+                  </>
+                );
                 return (
                   <li key={item.title}>
-                    <Link href={item.href} className="group flex gap-4 py-4">
-                      <span className="mt-0.5 grid h-9 w-9 shrink-0 place-items-center rounded-full bg-accent-soft text-accent">
-                        <Icon className="h-4 w-4" aria-hidden="true" />
-                      </span>
-                      <span>
-                        <span className="flex items-center gap-1.5 text-sm font-bold text-heading group-hover:text-accent">
-                          {item.title}
-                          <ArrowLeft className="h-3.5 w-3.5 opacity-0 transition-opacity group-hover:opacity-100" aria-hidden="true" />
-                        </span>
-                        <span className="mt-1 block text-sm leading-7 text-muted">{item.text}</span>
-                      </span>
-                    </Link>
+                    {"external" in item && item.external ? (
+                      <a
+                        href={item.href}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="group flex gap-4 py-4"
+                      >
+                        {content}
+                      </a>
+                    ) : (
+                      <Link href={item.href} className="group flex gap-4 py-4">
+                        {content}
+                      </Link>
+                    )}
                   </li>
                 );
               })}
@@ -483,9 +505,14 @@ export default function HomePage() {
             </p>
           </div>
           <div className="flex flex-col gap-3 sm:flex-row lg:justify-end">
-            <a href={`tel:${site.phone}`} className="btn btn-primary">
-              <Phone className="h-4 w-4" aria-hidden="true" />
-              <span className="num">{site.phoneDisplay}</span>
+            <a
+              href={site.bale}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="btn btn-primary"
+            >
+              <MessagesSquare className="h-4 w-4" aria-hidden="true" />
+              مشاورهٔ رایگان در بله
             </a>
             <Link href="/contact" className="btn btn-outline">
               سایر راه‌های تماس

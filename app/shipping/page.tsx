@@ -79,7 +79,7 @@ export default function ShippingPage() {
         <h2>پیگیری سفارش</h2>
         <p>
           پس از ثبت سفارش، کد رهگیری یا شماره باربری برای شما ارسال می‌شود. برای هماهنگی تحویل و
-          تغییر آدرس با <span className="num">{site.phoneDisplay}</span> تماس بگیرید.
+          تغییر آدرس با <span className="phone">{site.phoneDisplay}</span> تماس بگیرید.
         </p>
       </div>
 

@@ -1,7 +1,7 @@
 import Link from "next/link";
 import Image from "next/image";
 import { notFound } from "next/navigation";
-import { Check, Phone, ShieldCheck, Truck } from "lucide-react";
+import { Check, MessagesSquare, Phone, ShieldCheck, Truck } from "lucide-react";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { ProductArt } from "@/components/ProductArt";
 import { ProductGrid } from "@/components/ProductCard";
@@ -198,12 +198,21 @@ export default async function ProductPage({ params }: { params: Promise<{ slug: 
             <div className="flex flex-col gap-2 sm:flex-row">
               <a href={`tel:${site.phone}`} className="btn btn-primary flex-1">
                 <Phone className="h-4 w-4" aria-hidden="true" />
-                سفارش تلفنی: <span className="num">{site.phoneDisplay}</span>
+                سفارش تلفنی: <span className="phone">{site.phoneDisplay}</span>
               </a>
               <Link href="/contact" className="btn btn-outline flex-1">
                 درخواست پیش‌فاکتور
               </Link>
             </div>
+            <a
+              href={site.bale}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="mt-3 inline-flex items-center gap-2 text-sm font-bold text-accent hover:text-accent-strong"
+            >
+              <MessagesSquare className="h-4 w-4" aria-hidden="true" />
+              مشاورهٔ رایگان در بله
+            </a>
             <p className="mt-3 text-2xs leading-6 text-muted">{site.priceNote}</p>
           </div>
 

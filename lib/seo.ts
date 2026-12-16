@@ -14,6 +14,13 @@ type PageMetaInput = {
   path: string;
   noindex?: boolean;
   type?: "website" | "article";
+  keywords?: string[];
+  image?: {
+    url: string;
+    alt: string;
+    width?: number;
+    height?: number;
+  };
 };
 
 export function pageMetadata({
@@ -22,11 +29,22 @@ export function pageMetadata({
   path,
   noindex = false,
   type = "website",
+  keywords,
+  image,
 }: PageMetaInput): Metadata {
   const url = absoluteUrl(path);
+  const ogImage = image
+    ? {
+        url: absoluteUrl(image.url),
+        alt: image.alt,
+        ...(image.width ? { width: image.width } : {}),
+        ...(image.height ? { height: image.height } : {}),
+      }
+    : undefined;
   return {
     title,
     description,
+    ...(keywords?.length ? { keywords } : {}),
     alternates: { canonical: url },
     robots: noindex
       ? { index: false, follow: true }
@@ -38,11 +56,13 @@ export function pageMetadata({
       url,
       siteName: site.name,
       locale: "fa_IR",
+      ...(ogImage ? { images: [ogImage] } : {}),
     },
     twitter: {
       card: "summary_large_image",
       title,
       description,
+      ...(ogImage ? { images: [ogImage] } : {}),
     },
   };
 }

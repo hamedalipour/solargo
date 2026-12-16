@@ -1,2 +1,6 @@
 - rooftop-solar.jpg: Photo by RoyBuri on Pixabay (https://pixabay.com/photos/solar-roof-solar-energy-2666770/)
 - solar-technician.jpg: Photo by MariaGodfrida on Pixabay (https://pixabay.com/photos/solar-panels-placement-green-energy-943999/)
+- blog-solar-inverter.jpg: Photo by tjg_3d on Pixabay (https://pixabay.com/photos/inverter-sma-photovoltaic-1035177/)
+- blog-solar-panels-roof.jpg: Photo by AS_Photography on Pixabay (https://pixabay.com/photos/solar-panels-heating-1477987/)
+- blog-lithium-battery.jpg: Photo by Finnrich on Pixabay (https://pixabay.com/photos/battery-charge-technology-lithium-5305728/)
+- blog-electrical-engineer.jpg: Photo by This_is_Engineering on Pixabay (https://pixabay.com/photos/solar-panel-solar-panels-8499901/)
