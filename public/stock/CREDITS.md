@@ -1,0 +1,2 @@
+- rooftop-solar.jpg: Photo by RoyBuri on Pixabay (https://pixabay.com/photos/solar-roof-solar-energy-2666770/)
+- solar-technician.jpg: Photo by MariaGodfrida on Pixabay (https://pixabay.com/photos/solar-panels-placement-green-energy-943999/)
