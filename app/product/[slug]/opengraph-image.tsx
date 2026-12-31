@@ -1,5 +1,5 @@
 import { ImageResponse } from "next/og";
-import { brandName, getProduct } from "@/lib/catalog";
+import { brandName, getProduct, products } from "@/lib/catalog";
 import { formatToman } from "@/lib/format";
 import { primarySpec } from "@/lib/product";
 import { FaChip, FaLine } from "@/lib/og-text";
@@ -7,6 +7,10 @@ import { loadVazirmatn } from "@/lib/og";
 
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
+
+export function generateStaticParams() {
+  return products.map((product) => ({ slug: product.slug }));
+}
 
 const heading = "#0e1a16";
 const muted = "#5c6b65";
@@ -103,3 +107,5 @@ export default async function ProductOpengraphImage({
     },
   );
 }
+
+export const dynamic = "force-static";
