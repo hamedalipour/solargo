@@ -105,7 +105,7 @@ export default function HomePage() {
               id="hero-heading"
               className="mt-4 max-w-[13ch] text-display font-extrabold text-heading"
             >
-              اینورتر خورشیدی، آمادهٔ نصب
+              اینورتر خورشیدی خانگی و صنعتی
             </h1>
             <p className="mt-5 max-w-lg text-[0.95rem] leading-8 text-muted sm:text-base">
               عکس واقعی محصول، قیمت تومانی و زمان ارسال کنار هم؛ انتخاب مدل مناسب در سه دقیقه،

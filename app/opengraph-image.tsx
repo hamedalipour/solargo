@@ -60,7 +60,7 @@ export default async function OpengraphImage() {
 
         <div style={{ display: "flex", flexDirection: "column", gap: 20, width: "100%" }}>
           <FaLine
-            text="اینورتر خورشیدی، آمادهٔ نصب"
+            text="اینورتر خورشیدی خانگی و صنعتی"
             fontSize={64}
             color={heading}
             fontWeight={700}
