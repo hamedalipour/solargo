@@ -79,7 +79,7 @@ export function ProductCard({ product }: { product: Product }) {
 
           <div className="mt-auto flex items-end justify-between gap-3 border-t border-line pt-3">
             <p className="num text-[1.05rem] font-extrabold text-heading">
-              {formatToman(product.priceToman)}
+              {product.inStock ? formatToman(product.priceToman) : "ناموجود"}
             </p>
             <span className="flex shrink-0 items-center gap-1 text-2xs font-semibold text-accent transition-transform duration-200 group-hover:-translate-x-0.5">
               جزئیات

@@ -104,7 +104,7 @@ export default async function ProductPage({ params }: { params: Promise<{ slug: 
               <span className="num">{product.model}</span>
               <span>{categoryLabels[product.category]}</span>
               <span className="num ms-auto font-bold text-heading">
-                {formatToman(product.priceToman)}
+                {product.inStock ? formatToman(product.priceToman) : "ناموجود"}
               </span>
             </figcaption>
           </figure>
@@ -172,7 +172,7 @@ export default async function ProductPage({ params }: { params: Promise<{ slug: 
               <div>
                 <p className="text-2xs text-muted">قیمت محصول</p>
                 <p className="num mt-1 text-[1.6rem] font-extrabold leading-tight text-heading">
-                  {formatToman(product.priceToman)}
+                  {product.inStock ? formatToman(product.priceToman) : "ناموجود"}
                 </p>
               </div>
               <p className="pb-1 text-2xs leading-6 text-muted">
