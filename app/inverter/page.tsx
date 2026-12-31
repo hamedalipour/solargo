@@ -22,7 +22,7 @@ const typeNotes: Record<"hybrid" | "on-grid" | "off-grid", string> = {
 };
 
 export default function InverterIndexPage() {
-  const products = [...inverterProducts].sort((a, b) => a.priceToman - b.priceToman);
+  const products = [...inverterProducts].sort((a, b) => Number(b.inStock) - Number(a.inStock) || a.priceToman - b.priceToman);
   const breadcrumbs = [
     { name: "خانه", path: "/" },
     { name: "اینورتر خورشیدی", path: "/inverter" },
@@ -67,7 +67,8 @@ export default function InverterIndexPage() {
       <nav aria-label="دسته‌بندی اینورتر" className="mt-8 grid gap-3 md:grid-cols-3">
         {(["hybrid", "on-grid", "off-grid"] as const).map((type, index) => {
           const list = getProductsByType(type);
-          const from = Math.min(...list.map((product) => product.priceToman));
+          const inStockList = list.filter((product) => product.inStock);
+          const from = inStockList.length ? Math.min(...inStockList.map((product) => product.priceToman)) : null;
           return (
             <Link
               key={type}
@@ -82,7 +83,7 @@ export default function InverterIndexPage() {
               <div className="mt-auto flex items-baseline justify-between gap-2 border-t border-line pt-3.5 text-2xs">
                 <span className="num text-muted">{formatNumber(list.length)} مدل</span>
                 <span className="flex items-center gap-1 font-bold text-accent">
-                  از {formatToman(from)}
+                  {from ? `از ${formatToman(from)}` : "ناموجود"}
                   <ArrowLeft
                     className="h-3.5 w-3.5 transition-transform duration-200 group-hover:-translate-x-1"
                     aria-hidden="true"
@@ -97,7 +98,7 @@ export default function InverterIndexPage() {
       <section className="mt-12" aria-labelledby="list-heading">
         <div className="mb-6 flex flex-wrap items-end justify-between gap-3 border-b border-line pb-4">
           <h2 id="list-heading" className="text-lg font-extrabold text-heading">
-            همه اینورترها <span className="text-sm font-medium text-muted">(ارزان‌ترین اول)</span>
+            همه اینورترها <span className="text-sm font-medium text-muted">(موجودها اول)</span>
           </h2>
           <p className="text-2xs text-muted">قیمت‌ها بدون احتساب مالیات بر ارزش افزوده است.</p>
         </div>

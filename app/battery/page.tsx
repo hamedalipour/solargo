@@ -15,7 +15,7 @@ const description =
 export const metadata = pageMetadata({ title, description, path: "/battery" });
 
 export default function BatteryPage() {
-  const products = [...batteryProducts].sort((a, b) => a.priceToman - b.priceToman);
+  const products = [...batteryProducts].sort((a, b) => Number(b.inStock) - Number(a.inStock) || a.priceToman - b.priceToman);
   const breadcrumbs = [
     { name: "خانه", path: "/" },
     { name: "باتری خورشیدی", path: "/battery" },

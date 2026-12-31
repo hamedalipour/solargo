@@ -101,7 +101,7 @@ export default async function InverterTypePage({ params }: { params: Promise<{ t
   if (!types.includes(type as InverterType)) notFound();
   const inverterType = type as InverterType;
   const page = content[inverterType];
-  const products = [...getProductsByType(inverterType)].sort((a, b) => a.priceToman - b.priceToman);
+  const products = [...getProductsByType(inverterType)].sort((a, b) => Number(b.inStock) - Number(a.inStock) || a.priceToman - b.priceToman);
   const cheapest = products[0];
   const breadcrumbs = [
     { name: "خانه", path: "/" },
