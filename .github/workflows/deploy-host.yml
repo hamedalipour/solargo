@@ -1,0 +1,31 @@
+name: Deploy to Mihan host
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+concurrency:
+  group: host-deploy
+  cancel-in-progress: false
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm run build
+        env:
+          STATIC_EXPORT: "true"
+          NEXT_PUBLIC_SITE_URL: https://maetco.ir
+      - name: Upload to host via FTP
+        uses: SamKirkland/FTP-Deploy-Action@v4.3.5
+        with:
+          server: ${{ secrets.FTP_SERVER }}
+          username: ${{ secrets.FTP_USERNAME }}
+          password: ${{ secrets.FTP_PASSWORD }}
+          local-dir: ./out/
+          server-dir: ./public_html/
+          dangerous-clean-slate: false
