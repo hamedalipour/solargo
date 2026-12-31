@@ -1,0 +1,514 @@
+[
+  {
+    "slug": "kaco-blueplanet-5-nx3",
+    "title": "اینورتر آنگرید کاکو blueplanet 5.0 NX3 ۵ کیلووات",
+    "category": "inverter",
+    "priceToman": 99850000,
+    "inStock": true,
+    "image": "/products/kaco-blueplanet-5-nx3.jpg"
+  },
+  {
+    "slug": "kaco-blueplanet-10-nx3-m2",
+    "title": "اینورتر آنگرید کاکو blueplanet 10.0 NX3 M2 ۱۰ کیلووات",
+    "category": "inverter",
+    "priceToman": 199850000,
+    "inStock": true,
+    "image": "/products/kaco-blueplanet-10-nx3-m2.jpg"
+  },
+  {
+    "slug": "kaco-blueplanet-15-nx3-m2",
+    "title": "اینورتر آنگرید کاکو blueplanet 15.0 NX3 M2 ۱۵ کیلووات",
+    "category": "inverter",
+    "priceToman": 279850000,
+    "inStock": true,
+    "image": "/products/kaco-blueplanet-15-nx3-m2.jpg"
+  },
+  {
+    "slug": "kaco-blueplanet-20-nx3-m2",
+    "title": "اینورتر آنگرید کاکو blueplanet 20.0 NX3 M2 ۲۰ کیلووات",
+    "category": "inverter",
+    "priceToman": 379850000,
+    "inStock": true,
+    "image": "/products/kaco-blueplanet-20-nx3-m2.jpg"
+  },
+  {
+    "slug": "growatt-min-5000-tl-x",
+    "title": "اینورتر آنگرید گرووات MIN 5000TL-X",
+    "category": "inverter",
+    "priceToman": 32500000,
+    "inStock": false,
+    "image": null
+  },
+  {
+    "slug": "growatt-mod-10ktl3-x",
+    "title": "اینورتر آنگرید سه‌فاز گرووات MOD 10KTL3-X",
+    "category": "inverter",
+    "priceToman": 58000000,
+    "inStock": false,
+    "image": "/products/growatt-mod-10ktl3-x.webp"
+  },
+  {
+    "slug": "growatt-spf-6000-es-plus",
+    "title": "اینورتر آفگرید گرووات SPF 6000 ES Plus",
+    "category": "inverter",
+    "priceToman": 42000000,
+    "inStock": false,
+    "image": "/products/growatt-spf-6000-es-plus.webp"
+  },
+  {
+    "slug": "growatt-sph-10000-tl3-bh",
+    "title": "اینورتر هیبریدی سه‌فاز گرووات SPH 10000TL3 BH",
+    "category": "inverter",
+    "priceToman": 96000000,
+    "inStock": false,
+    "image": null
+  },
+  {
+    "slug": "growatt-spf-5000-es",
+    "title": "اینورتر آفگرید گرووات SPF 5000 ES",
+    "category": "inverter",
+    "priceToman": 36000000,
+    "inStock": false,
+    "image": "/products/growatt-spf-5000-es.webp"
+  },
+  {
+    "slug": "growatt-spf-3000-es",
+    "title": "اینورتر آفگرید گرووات SPF 3000 ES",
+    "category": "inverter",
+    "priceToman": 24500000,
+    "inStock": false,
+    "image": null
+  },
+  {
+    "slug": "deye-sun-5k-sg03lp1-eu",
+    "title": "اینورتر هیبریدی دایو SUN-5K-SG03LP1-EU",
+    "category": "inverter",
+    "priceToman": 48500000,
+    "inStock": false,
+    "image": null
+  },
+  {
+    "slug": "deye-sun-8k-sg04lp3-eu",
+    "title": "اینورتر هیبریدی سه‌فاز دایو SUN-8K-SG04LP3-EU",
+    "category": "inverter",
+    "priceToman": 72000000,
+    "inStock": false,
+    "image": null
+  },
+  {
+    "slug": "deye-sun-12k-sg04lp3-eu",
+    "title": "اینورتر هیبریدی سه‌فاز دایو SUN-12K-SG04LP3-EU",
+    "category": "inverter",
+    "priceToman": 105000000,
+    "inStock": false,
+    "image": null
+  },
+  {
+    "slug": "deye-sun-3-6k-sg03lp1-eu",
+    "title": "اینورتر هیبریدی دایو SUN-3.6K-SG03LP1-EU",
+    "category": "inverter",
+    "priceToman": 39000000,
+    "inStock": false,
+    "image": null
+  },
+  {
+    "slug": "huawei-sun2000-5ktl-l1",
+    "title": "اینورتر هیبریدی هوآوی SUN2000-5KTL-L1",
+    "category": "inverter",
+    "priceToman": 41000000,
+    "inStock": false,
+    "image": null
+  },
+  {
+    "slug": "huawei-sun2000-10ktl-m1",
+    "title": "اینورتر سه‌فاز هوآوی SUN2000-10KTL-M1",
+    "category": "inverter",
+    "priceToman": 78000000,
+    "inStock": false,
+    "image": null
+  },
+  {
+    "slug": "huawei-sun2000-6ktl-l1",
+    "title": "اینورتر هیبریدی هوآوی SUN2000-6KTL-L1",
+    "category": "inverter",
+    "priceToman": 47000000,
+    "inStock": false,
+    "image": null
+  },
+  {
+    "slug": "goodwe-gw5000-es",
+    "title": "اینورتر هیبریدی گودوی GW5000-ES",
+    "category": "inverter",
+    "priceToman": 52000000,
+    "inStock": false,
+    "image": null
+  },
+  {
+    "slug": "goodwe-gw10k-et",
+    "title": "اینورتر هیبریدی سه‌فاز گودوی GW10K-ET",
+    "category": "inverter",
+    "priceToman": 92000000,
+    "inStock": false,
+    "image": null
+  },
+  {
+    "slug": "goodwe-gw5000-ns",
+    "title": "اینورتر آنگرید گودوی GW5000-NS",
+    "category": "inverter",
+    "priceToman": 31000000,
+    "inStock": false,
+    "image": null
+  },
+  {
+    "slug": "sofar-hyd-6000-es",
+    "title": "اینورتر هیبریدی سافار HYD 6000-ES",
+    "category": "inverter",
+    "priceToman": 58000000,
+    "inStock": false,
+    "image": null
+  },
+  {
+    "slug": "sofar-hyd-10000-es",
+    "title": "اینورتر هیبریدی سه‌فاز سافار HYD 10000-ES",
+    "category": "inverter",
+    "priceToman": 98000000,
+    "inStock": false,
+    "image": null
+  },
+  {
+    "slug": "sofar-3000-tl-g2",
+    "title": "اینورتر آنگرید سافار 3000TL G2",
+    "category": "inverter",
+    "priceToman": 19500000,
+    "inStock": false,
+    "image": null
+  },
+  {
+    "slug": "victron-multiplus-ii-48-5000",
+    "title": "اینورتر هیبریدی ویکترون MultiPlus-II 48/5000",
+    "category": "inverter",
+    "priceToman": 165000000,
+    "inStock": false,
+    "image": null
+  },
+  {
+    "slug": "victron-quattro-48-10000",
+    "title": "اینورتر هیبریدی ویکترون Quattro 48/10000",
+    "category": "inverter",
+    "priceToman": 310000000,
+    "inStock": false,
+    "image": null
+  },
+  {
+    "slug": "must-pv18-3024-vhm",
+    "title": "اینورتر آفگرید ماست PV18-3024 VHM",
+    "category": "inverter",
+    "priceToman": 15800000,
+    "inStock": false,
+    "image": null
+  },
+  {
+    "slug": "must-ep20-6200-pro",
+    "title": "اینورتر آفگرید ماست EP20-6200 PRO",
+    "category": "inverter",
+    "priceToman": 27500000,
+    "inStock": false,
+    "image": null
+  },
+  {
+    "slug": "felicity-ivem-6048",
+    "title": "اینورتر آفگرید فلیسیتی IVEM 6048",
+    "category": "inverter",
+    "priceToman": 34000000,
+    "inStock": false,
+    "image": null
+  },
+  {
+    "slug": "sungrow-sg5-0rs",
+    "title": "اینورتر آنگرید سانگرو SG5.0RS",
+    "category": "inverter",
+    "priceToman": 33000000,
+    "inStock": false,
+    "image": null
+  },
+  {
+    "slug": "sungrow-sg10rt",
+    "title": "اینورتر آنگرید سه‌فاز سانگرو SG10RT",
+    "category": "inverter",
+    "priceToman": 62000000,
+    "inStock": false,
+    "image": null
+  },
+  {
+    "slug": "growatt-spf-6000-es-h",
+    "title": "اینورتر هیبریدی گرووات SPF 6000 ES-H",
+    "category": "inverter",
+    "priceToman": 49500000,
+    "inStock": false,
+    "image": "/products/growatt-spf-6000-es-h.webp"
+  },
+  {
+    "slug": "growatt-wit-15k-hu",
+    "title": "اینورتر هیبریدی سه‌فاز گرووات WIT 15K-HU",
+    "category": "inverter",
+    "priceToman": 215000000,
+    "inStock": false,
+    "image": "/products/growatt-wit-15k-hu.webp"
+  },
+  {
+    "slug": "growatt-wit-25k-hu",
+    "title": "اینورتر هیبریدی سه‌فاز گرووات WIT 25K-HU",
+    "category": "inverter",
+    "priceToman": 325000000,
+    "inStock": false,
+    "image": "/products/growatt-wit-25k-hu.webp"
+  },
+  {
+    "slug": "growatt-max-100ktl3-x",
+    "title": "اینورتر آنگرید سه‌فاز گرووات MAX 100KTL3-X",
+    "category": "inverter",
+    "priceToman": 780000000,
+    "inStock": false,
+    "image": "/products/growatt-max-100ktl3-x.webp"
+  },
+  {
+    "slug": "growatt-mid-50ktl3-x2",
+    "title": "اینورتر آنگرید سه‌فاز گرووات MID 50KTL3-X2",
+    "category": "inverter",
+    "priceToman": 430000000,
+    "inStock": false,
+    "image": "/products/growatt-mid-50ktl3-x2.webp"
+  },
+  {
+    "slug": "growatt-spe-12000-es",
+    "title": "اینورتر هیبریدی تک‌فاز گرووات SPE 12000 ES",
+    "category": "inverter",
+    "priceToman": 168000000,
+    "inStock": false,
+    "image": "/products/growatt-spe-12000-es.webp"
+  },
+  {
+    "slug": "growatt-wit-20k-hu",
+    "title": "اینورتر هیبریدی سه‌فاز گرووات WIT 20K-HU",
+    "category": "inverter",
+    "priceToman": 275000000,
+    "inStock": false,
+    "image": "/products/growatt-wit-20k-hu.webp"
+  },
+  {
+    "slug": "huawei-sun2000-115ktl-m2",
+    "title": "اینورتر آنگرید سه‌فاز هوآوی SUN2000-115KTL-M2",
+    "category": "inverter",
+    "priceToman": 890000000,
+    "inStock": false,
+    "image": "/products/huawei-sun2000-115ktl-m2.webp"
+  },
+  {
+    "slug": "huawei-sun2000-330ktl-h2",
+    "title": "اینورتر آنگرید سه‌فاز هوآوی SUN2000-330KTL-H2",
+    "category": "inverter",
+    "priceToman": 2150000000,
+    "inStock": false,
+    "image": "/products/huawei-sun2000-330ktl-h2.webp"
+  },
+  {
+    "slug": "kstar-kac125dp2",
+    "title": "اینورتر هیبریدی سه‌فاز کی‌استار KAC125DP2",
+    "category": "inverter",
+    "priceToman": 1180000000,
+    "inStock": false,
+    "image": "/products/kstar-kac125dp2.webp"
+  },
+  {
+    "slug": "kstar-g125kt7",
+    "title": "اینورتر آنگرید سه‌فاز کی‌استار G125KT7",
+    "category": "inverter",
+    "priceToman": 760000000,
+    "inStock": false,
+    "image": "/products/kstar-g125kt7.webp"
+  },
+  {
+    "slug": "solis-s6-eh1p6k-l-plus",
+    "title": "اینورتر هیبریدی تک‌فاز سولیس S6-EH1P6K-L-PLUS",
+    "category": "inverter",
+    "priceToman": 62000000,
+    "inStock": false,
+    "image": "/products/solis-s6-eh1p6k-l-plus.webp"
+  },
+  {
+    "slug": "solis-s6-eh3p15k02-nvyd-l",
+    "title": "اینورتر هیبریدی سه‌فاز سولیس S6-EH3P15K02-NVYD-L",
+    "category": "inverter",
+    "priceToman": 195000000,
+    "inStock": false,
+    "image": "/products/solis-s6-eh3p15k02-nvyd-l.webp"
+  },
+  {
+    "slug": "solis-s6-gu3p275k06-ev-nd",
+    "title": "اینورتر آنگرید سه‌فاز سولیس S6-GU3P275K06-EV-ND",
+    "category": "inverter",
+    "priceToman": 1480000000,
+    "inStock": false,
+    "image": "/products/solis-s6-gu3p275k06-ev-nd.webp"
+  },
+  {
+    "slug": "solis-s6-gu3p350k06-ev-nd",
+    "title": "اینورتر آنگرید سه‌فاز سولیس S6-GU3P350K06-EV-ND",
+    "category": "inverter",
+    "priceToman": 1890000000,
+    "inStock": false,
+    "image": "/products/solis-s6-gu3p350k06-ev-nd.webp"
+  },
+  {
+    "slug": "sungrow-sg125cx-p3",
+    "title": "اینورتر آنگرید سه‌فاز سانگرو SG125CX-P3",
+    "category": "inverter",
+    "priceToman": 780000000,
+    "inStock": false,
+    "image": "/products/sungrow-sg125cx-p3.webp"
+  },
+  {
+    "slug": "pylontech-us5000",
+    "title": "باتری لیتیومی پایلون‌تک US5000",
+    "category": "battery",
+    "priceToman": 62000000,
+    "inStock": false,
+    "image": null
+  },
+  {
+    "slug": "pylontech-us3000c",
+    "title": "باتری لیتیومی پایلون‌تک US3000C",
+    "category": "battery",
+    "priceToman": 44000000,
+    "inStock": false,
+    "image": null
+  },
+  {
+    "slug": "felicity-lpf-48100",
+    "title": "باتری لیتیومی فلیسیتی LPF 48100",
+    "category": "battery",
+    "priceToman": 38500000,
+    "inStock": false,
+    "image": null
+  },
+  {
+    "slug": "deye-se-g5-1",
+    "title": "باتری لیتیومی دایو SE-G5.1",
+    "category": "battery",
+    "priceToman": 46000000,
+    "inStock": false,
+    "image": null
+  },
+  {
+    "slug": "huawei-luna2000-5-s0",
+    "title": "باتری لیتیومی هوآوی LUNA2000-5-S0",
+    "category": "battery",
+    "priceToman": 88000000,
+    "inStock": false,
+    "image": null
+  },
+  {
+    "slug": "must-lp16-200",
+    "title": "باتری لیتیومی ماست LP16-200",
+    "category": "battery",
+    "priceToman": 78000000,
+    "inStock": false,
+    "image": null
+  },
+  {
+    "slug": "growatt-ark-2-5h-a1",
+    "title": "باتری لیتیومی گرووات ARK 2.5H-A1",
+    "category": "battery",
+    "priceToman": 34000000,
+    "inStock": false,
+    "image": null
+  },
+  {
+    "slug": "goodwe-lynx-home-lx-f5-0-h",
+    "title": "باتری لیتیومی گودوی Lynx Home F5.0",
+    "category": "battery",
+    "priceToman": 55000000,
+    "inStock": false,
+    "image": null
+  },
+  {
+    "slug": "growatt-hope-5-0l-b1",
+    "title": "باتری لیتیومی گرووات HOPE 5.0L-B1",
+    "category": "battery",
+    "priceToman": 94000000,
+    "inStock": false,
+    "image": "/products/growatt-hope-5-0l-b1.webp"
+  },
+  {
+    "slug": "growatt-hope-16-0lm-a1",
+    "title": "باتری لیتیومی گرووات HOPE 16.0LM-A1",
+    "category": "battery",
+    "priceToman": 258000000,
+    "inStock": false,
+    "image": "/products/growatt-hope-16-0lm-a1.webp"
+  },
+  {
+    "slug": "longi-hi-mo6-440m",
+    "title": "پنل خورشیدی لانگی Hi-MO6 440 وات",
+    "category": "panel",
+    "priceToman": 8900000,
+    "inStock": false,
+    "image": null
+  },
+  {
+    "slug": "ja-solar-jam72d40-585mb",
+    "title": "پنل خورشیدی JA Solar 585 وات",
+    "category": "panel",
+    "priceToman": 11200000,
+    "inStock": false,
+    "image": null
+  },
+  {
+    "slug": "trina-tsm-ne09rc-440",
+    "title": "پنل خورشیدی ترینا 440 وات",
+    "category": "panel",
+    "priceToman": 8700000,
+    "inStock": false,
+    "image": null
+  },
+  {
+    "slug": "canadian-solar-hiku6-450ms",
+    "title": "پنل خورشیدی کانادین سولار 450 وات",
+    "category": "panel",
+    "priceToman": 9100000,
+    "inStock": false,
+    "image": null
+  },
+  {
+    "slug": "longi-hi-mo7-570m",
+    "title": "پنل خورشیدی لانگی Hi-MO7 570 وات",
+    "category": "panel",
+    "priceToman": 11600000,
+    "inStock": false,
+    "image": null
+  },
+  {
+    "slug": "ja-solar-jam54d40-430lb",
+    "title": "پنل خورشیدی JA Solar 430 وات",
+    "category": "panel",
+    "priceToman": 8300000,
+    "inStock": false,
+    "image": null
+  },
+  {
+    "slug": "ja-solar-jam66d46-725lb",
+    "title": "پنل خورشیدی JA Solar 725 وات دوطرفه",
+    "category": "panel",
+    "priceToman": 9900000,
+    "inStock": false,
+    "image": "/products/ja-solar-725w.webp"
+  },
+  {
+    "slug": "trina-tsm-neg21c-2-715",
+    "title": "پنل خورشیدی ترینا 715 وات دوطرفه",
+    "category": "panel",
+    "priceToman": 9600000,
+    "inStock": false,
+    "image": "/products/trina-715w.webp"
+  }
+]

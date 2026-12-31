@@ -6,6 +6,7 @@ import { ChevronDown, MessagesSquare, Phone, Truck } from "lucide-react";
 import { navigation, site } from "@/content/site";
 import { Logo } from "@/components/Logo";
 import { SocialLinks } from "@/components/SocialLinks";
+import { CartLink } from "@/components/CartLink";
 
 const inverterTypes = [
   { href: "/inverter/hybrid", label: "هیبریدی" },
@@ -37,6 +38,7 @@ export function SiteHeader() {
       <div className="border-b border-line bg-canvas/95 backdrop-blur supports-[backdrop-filter]:bg-canvas/80">
         <div className="container-page flex min-h-[3.75rem] items-center justify-between gap-3 py-2 lg:min-h-16">
           <Logo />
+          <CartLink />
 
           <nav aria-label="ناوبری اصلی" className="hidden items-center gap-0.5 lg:flex">
             <div className="group relative">

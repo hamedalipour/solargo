@@ -20,6 +20,7 @@ import { inventoryLabel, primarySpec } from "@/lib/product";
 import { categoryPath, categoryTitle, inverterTypeShort } from "@/lib/labels";
 import { breadcrumbJsonLd, JsonLd, productJsonLd } from "@/lib/jsonld";
 import { pageMetadata } from "@/lib/seo";
+import { AddToCart } from "@/components/AddToCart";
 
 export const dynamicParams = false;
 
@@ -196,7 +197,10 @@ export default async function ProductPage({ params }: { params: Promise<{ slug: 
             </dl>
 
             <div className="flex flex-col gap-2 sm:flex-row">
-              <a href={`tel:${site.phone}`} className="btn btn-primary flex-1">
+              {product.inStock && (
+                <AddToCart slug={product.slug} title={product.title} priceToman={product.priceToman} />
+              )}
+              <a href={`tel:${site.phone}`} className="btn btn-outline flex-1">
                 <Phone className="h-4 w-4" aria-hidden="true" />
                 سفارش تلفنی: <span className="phone">{site.phoneDisplay}</span>
               </a>
