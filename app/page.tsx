@@ -143,26 +143,22 @@ export default function HomePage() {
             <div className="rounded-[var(--radius-card)] bg-paper p-5 ring-1 ring-line/70 sm:p-8">
               <div className="flex items-center justify-between gap-3 text-2xs text-muted">
                 <span className="font-semibold text-ink">ویترین امروز</span>
-                <span>عکس واقعی محصول</span>
+                <span>اینورترهای ۵۰ کیلووات آنگرید</span>
               </div>
-              <Link href={`/product/${hero.slug}`} className="block">
+              <Link href="/inverter" className="block">
                 <Image
-                  src="/products/growatt-wit-15k-hu.webp"
-                  alt={hero.image?.alt ?? hero.title}
-                  width={768}
-                  height={768}
+                  src="/vitrin-50kw.jpg"
+                  alt="اینورترهای ۵۰ کیلووات آنگرید فرونیوس، هوآوی و کاکو"
+                  width={1000}
+                  height={1040}
                   priority
                   sizes="(max-width: 1024px) 90vw, 440px"
-                  className="mx-auto aspect-square w-full max-w-[26rem] object-contain mix-blend-multiply transition-transform duration-300 hover:scale-[1.02]"
+                  className="mx-auto w-full max-w-[26rem] rounded-[var(--radius-card)] object-cover transition-transform duration-300 hover:scale-[1.02]"
                 />
               </Link>
               <figcaption className="gallery-label mt-2">
-                <b>{heroBrand?.name ?? "گرووات"}</b>
-                <span className="num">{hero.model}</span>
-                <span>هیبریدی سه‌فاز · {formatNumber(hero.powerKw ?? 0)} کیلووات</span>
-                <span className="num ms-auto font-bold text-heading">
-                  {formatToman(hero.priceToman)}
-                </span>
+                <b>اینورتر ۵۰ کیلووات</b>
+                <span>آنگرید · فرونیوس، هوآوی، کاکو</span>
               </figcaption>
             </div>
             <div className="mt-3 flex items-center justify-between gap-3 text-xs">
@@ -171,10 +167,10 @@ export default function HomePage() {
                 موجود · ارسال از تهران
               </span>
               <Link
-                href={`/product/${hero.slug}`}
+                href="/inverter"
                 className="inline-flex items-center gap-1 font-semibold text-ink hover:text-accent"
               >
-                مشاهدهٔ محصول
+                مشاهدهٔ اینورترها
                 <ArrowLeft className="h-3.5 w-3.5" aria-hidden="true" />
               </Link>
             </div>
