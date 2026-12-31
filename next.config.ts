@@ -13,7 +13,9 @@ const nextConfig: NextConfig = {
     : {}),
   images: {
     formats: ["image/avif", "image/webp"],
-    unoptimized: isGitHubPages,
+    ...(isGitHubPages
+      ? { loader: "custom" as const, loaderFile: "./lib/image-loader.ts" }
+      : {}),
   },
   poweredByHeader: false,
 };
