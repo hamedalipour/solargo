@@ -108,8 +108,7 @@ export default function HomePage() {
               اینورتر خورشیدی خانگی و صنعتی
             </h1>
             <p className="mt-5 max-w-lg text-[0.95rem] leading-8 text-muted sm:text-base">
-              عکس واقعی محصول، قیمت تومانی و زمان ارسال کنار هم؛ انتخاب مدل مناسب در سه دقیقه،
-              بدون رفت‌وبرگشت بین سایت‌ها.
+              عاملیت فروش شرکت کاکو آلمان در ایران
             </p>
 
             <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:items-center">
