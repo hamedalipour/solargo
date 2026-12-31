@@ -55,7 +55,7 @@ export function ProductCard({ product }: { product: Product }) {
               className={`h-1.5 w-1.5 rounded-full ${product.inStock ? "bg-accent" : "bg-warm"}`}
               aria-hidden="true"
             />
-            {product.inStock ? "موجود" : "پیش‌فروش"}
+            {product.inStock ? "موجود" : "ناموجود"}
           </p>
         </div>
 

@@ -79,10 +79,10 @@ const shelves = [
 export default function HomePage() {
   const hero = getProduct("growatt-wit-15k-hu") ?? inverterProducts[0];
   const featured = [
-    "growatt-wit-15k-hu",
-    "growatt-spf-6000-es-plus",
-    "growatt-mod-10ktl3-x",
-    "growatt-hope-16-0lm-a1",
+    "kaco-blueplanet-5-nx3",
+    "kaco-blueplanet-10-nx3-m2",
+    "kaco-blueplanet-15-nx3-m2",
+    "kaco-blueplanet-20-nx3-m2",
   ]
     .map((slug) => getProduct(slug))
     .filter((product): product is NonNullable<typeof product> => Boolean(product));
@@ -255,7 +255,7 @@ export default function HomePage() {
           <div>
             <p className="eyebrow">پرفروش‌های ویترین</p>
             <h2 id="featured-heading" className="mt-3 text-h2 font-extrabold">
-              چهار مدلی که بیشتر انتخاب می‌شوند
+              اینورترهای کاکو آلمان؛ موجود و آماده فروش
             </h2>
           </div>
           <Link href="/inverter" className="group inline-flex items-center gap-1.5 text-sm font-bold text-accent">

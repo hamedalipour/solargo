@@ -3,7 +3,7 @@ import { formatNumber } from "@/lib/format";
 import { inverterTypeShort } from "@/lib/labels";
 
 export function inventoryLabel(product: Product): string {
-  return product.inStock ? "موجود در انبار" : "پیش‌فروش";
+  return product.inStock ? "موجود در انبار" : "ناموجود";
 }
 
 export function primarySpec(product: Product): string {

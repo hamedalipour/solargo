@@ -4,6 +4,126 @@ const updatedAt = "2026-12-12";
 
 export const inverters: ProductInput[] = [
   {
+    slug: "kaco-blueplanet-5-nx3",
+    category: "inverter",
+    brand: "kaco",
+    model: "blueplanet 5.0 NX3",
+    title: "اینورتر آنگرید کاکو blueplanet 5.0 NX3 ۵ کیلووات",
+    type: "on-grid",
+    powerKw: 5,
+    phases: 3,
+    warrantyYears: 5,
+    priceToman: 99_850_000,
+    inStock: true,
+    summary:
+      "اینورتر آنگرید ۵ کیلوواتی کاکو آلمان سری blueplanet برای سیستم‌های خورشیدی خانگی و صنعتی متصل به شبکه؛ عاملیت فروش شرکت کاکو آلمان در ایران.",
+    highlights: [
+      "ساخت آلمان، سری blueplanet کاکو",
+      "مناسب سیستم‌های خانگی و صنعتی آنگرید",
+      "عاملیت فروش شرکت کاکو آلمان در ایران",
+    ],
+    specs: [
+      { label: "توان خروجی نامی", value: "۵ کیلووات" },
+      { label: "نوع اینورتر", value: "آنگرید (متصل به شبکه)" },
+      { label: "برند", value: "کاکو آلمان (KACO)" },
+      { label: "سری", value: "blueplanet" },
+      { label: "گارانتی", value: "۵ سال" },
+    ],
+    useCases: ["سیستم خورشیدی خانگی", "سیستم خورشیدی صنعتی", "فروش برق به شبکه"],
+    image: { src: "/products/kaco-blueplanet-5-nx3.jpg", alt: "اینورتر کاکو blueplanet 5.0 NX3", width: 700, height: 588 },
+    updatedAt: "2026-12-31",
+  },
+  {
+    slug: "kaco-blueplanet-10-nx3-m2",
+    category: "inverter",
+    brand: "kaco",
+    model: "blueplanet 10.0 NX3 M2",
+    title: "اینورتر آنگرید کاکو blueplanet 10.0 NX3 M2 ۱۰ کیلووات",
+    type: "on-grid",
+    powerKw: 10,
+    phases: 3,
+    warrantyYears: 5,
+    priceToman: 199_850_000,
+    inStock: true,
+    summary:
+      "اینورتر آنگرید ۱۰ کیلوواتی کاکو آلمان سری blueplanet برای سیستم‌های خورشیدی خانگی و صنعتی متصل به شبکه؛ عاملیت فروش شرکت کاکو آلمان در ایران.",
+    highlights: [
+      "ساخت آلمان، سری blueplanet کاکو",
+      "مناسب سیستم‌های خانگی و صنعتی آنگرید",
+      "عاملیت فروش شرکت کاکو آلمان در ایران",
+    ],
+    specs: [
+      { label: "توان خروجی نامی", value: "۱۰ کیلووات" },
+      { label: "نوع اینورتر", value: "آنگرید (متصل به شبکه)" },
+      { label: "برند", value: "کاکو آلمان (KACO)" },
+      { label: "سری", value: "blueplanet" },
+      { label: "گارانتی", value: "۵ سال" },
+    ],
+    useCases: ["سیستم خورشیدی خانگی", "سیستم خورشیدی صنعتی", "فروش برق به شبکه"],
+    image: { src: "/products/kaco-blueplanet-10-nx3-m2.jpg", alt: "اینورتر کاکو blueplanet 10.0 NX3 M2", width: 700, height: 588 },
+    updatedAt: "2026-12-31",
+  },
+  {
+    slug: "kaco-blueplanet-15-nx3-m2",
+    category: "inverter",
+    brand: "kaco",
+    model: "blueplanet 15.0 NX3 M2",
+    title: "اینورتر آنگرید کاکو blueplanet 15.0 NX3 M2 ۱۵ کیلووات",
+    type: "on-grid",
+    powerKw: 15,
+    phases: 3,
+    warrantyYears: 5,
+    priceToman: 279_850_000,
+    inStock: true,
+    summary:
+      "اینورتر آنگرید ۱۵ کیلوواتی کاکو آلمان سری blueplanet برای سیستم‌های خورشیدی خانگی و صنعتی متصل به شبکه؛ عاملیت فروش شرکت کاکو آلمان در ایران.",
+    highlights: [
+      "ساخت آلمان، سری blueplanet کاکو",
+      "مناسب سیستم‌های خانگی و صنعتی آنگرید",
+      "عاملیت فروش شرکت کاکو آلمان در ایران",
+    ],
+    specs: [
+      { label: "توان خروجی نامی", value: "۱۵ کیلووات" },
+      { label: "نوع اینورتر", value: "آنگرید (متصل به شبکه)" },
+      { label: "برند", value: "کاکو آلمان (KACO)" },
+      { label: "سری", value: "blueplanet" },
+      { label: "گارانتی", value: "۵ سال" },
+    ],
+    useCases: ["سیستم خورشیدی خانگی", "سیستم خورشیدی صنعتی", "فروش برق به شبکه"],
+    image: { src: "/products/kaco-blueplanet-15-nx3-m2.jpg", alt: "اینورتر کاکو blueplanet 15.0 NX3 M2", width: 700, height: 588 },
+    updatedAt: "2026-12-31",
+  },
+  {
+    slug: "kaco-blueplanet-20-nx3-m2",
+    category: "inverter",
+    brand: "kaco",
+    model: "blueplanet 20.0 NX3 M2",
+    title: "اینورتر آنگرید کاکو blueplanet 20.0 NX3 M2 ۲۰ کیلووات",
+    type: "on-grid",
+    powerKw: 20,
+    phases: 3,
+    warrantyYears: 5,
+    priceToman: 379_850_000,
+    inStock: true,
+    summary:
+      "اینورتر آنگرید ۲۰ کیلوواتی کاکو آلمان سری blueplanet برای سیستم‌های خورشیدی خانگی و صنعتی متصل به شبکه؛ عاملیت فروش شرکت کاکو آلمان در ایران.",
+    highlights: [
+      "ساخت آلمان، سری blueplanet کاکو",
+      "مناسب سیستم‌های خانگی و صنعتی آنگرید",
+      "عاملیت فروش شرکت کاکو آلمان در ایران",
+    ],
+    specs: [
+      { label: "توان خروجی نامی", value: "۲۰ کیلووات" },
+      { label: "نوع اینورتر", value: "آنگرید (متصل به شبکه)" },
+      { label: "برند", value: "کاکو آلمان (KACO)" },
+      { label: "سری", value: "blueplanet" },
+      { label: "گارانتی", value: "۵ سال" },
+    ],
+    useCases: ["سیستم خورشیدی خانگی", "سیستم خورشیدی صنعتی", "فروش برق به شبکه"],
+    image: { src: "/products/kaco-blueplanet-20-nx3-m2.jpg", alt: "اینورتر کاکو blueplanet 20.0 NX3 M2", width: 700, height: 588 },
+    updatedAt: "2026-12-31",
+  },
+  {
     slug: "growatt-min-5000-tl-x",
     category: "inverter",
     brand: "growatt",
@@ -16,7 +136,7 @@ export const inverters: ProductInput[] = [
     efficiency: 98.4,
     warrantyYears: 5,
     priceToman: 32_500_000,
-    inStock: true,
+    inStock: false,
     summary:
       "اینورتر آنگرید تک‌فاز ۵ کیلوواتی گرووات با دو MPPT مستقل، مناسب بام‌های مسکونی با سایه جزئی و اپلیکیشن پایش از راه دور.",
     highlights: [
@@ -50,7 +170,7 @@ export const inverters: ProductInput[] = [
     efficiency: 98.6,
     warrantyYears: 5,
     priceToman: 58_000_000,
-    inStock: true,
+    inStock: false,
     summary:
       "اینورتر سه‌فاز ۱۰ کیلوواتی گرووات برای کارگاه‌ها و مجتمع‌های کوچک؛ خروجی سه‌فاز متعادل و پشتیبانی از پنل‌های توان‌بالا.",
     highlights: [
@@ -90,7 +210,7 @@ export const inverters: ProductInput[] = [
     efficiency: 93,
     warrantyYears: 2,
     priceToman: 42_000_000,
-    inStock: true,
+    inStock: false,
     summary:
       "اینورتر آفگرید ۶ کیلوواتی با شارژ کنترلر MPPT داخلی و ورودی باتری ۴۸ ولت؛ انتخاب رایج برای خانه‌های خارج از شبکه و ویلا.",
     highlights: [
@@ -162,7 +282,7 @@ export const inverters: ProductInput[] = [
     efficiency: 93,
     warrantyYears: 2,
     priceToman: 36_000_000,
-    inStock: true,
+    inStock: false,
     summary:
       "نسخه ۵ کیلوواتی خانواده SPF با همان منطق کار و قیمت پایین‌تر؛ پرفروش‌ترین گزینه برای شروع یک سیستم مستقل کوچک.",
     highlights: [
@@ -200,7 +320,7 @@ export const inverters: ProductInput[] = [
     efficiency: 93,
     warrantyYears: 2,
     priceToman: 24_500_000,
-    inStock: true,
+    inStock: false,
     summary:
       "اینورتر ۳ کیلوواتی ۲۴ ولت برای بارهای سبک؛ گزینه اقتصادی برای روشنایی، یخچال و تلویزیون در ویلا.",
     highlights: [
@@ -232,7 +352,7 @@ export const inverters: ProductInput[] = [
     efficiency: 97.6,
     warrantyYears: 5,
     priceToman: 48_500_000,
-    inStock: true,
+    inStock: false,
     summary:
       "هیبریدی تک‌فاز ۵ کیلوواتی دایو با خروجی پشتیبان و پشتیبانی از باتری ۴۸ ولت؛ محبوب‌ترین مدل برای خانه‌هایی که هم شبکه دارند هم باتری.",
     highlights: [
@@ -265,7 +385,7 @@ export const inverters: ProductInput[] = [
     efficiency: 97.6,
     warrantyYears: 5,
     priceToman: 72_000_000,
-    inStock: true,
+    inStock: false,
     summary:
       "هیبریدی سه‌فاز ۸ کیلوواتی دایو برای بارهای سه‌فاز و پشتیبانی هم‌زمان از باتری ۴۸ ولت؛ انتخابی متعادل بین قیمت و توان.",
     highlights: [
@@ -331,7 +451,7 @@ export const inverters: ProductInput[] = [
     efficiency: 97.6,
     warrantyYears: 5,
     priceToman: 39_000_000,
-    inStock: true,
+    inStock: false,
     summary:
       "نسخه ۳٫۶ کیلوواتی دایو برای آپارتمان و بارهای سبک؛ همان امکانات هیبریدی در توان کمتر و قیمت پایین‌تر.",
     highlights: [
@@ -363,7 +483,7 @@ export const inverters: ProductInput[] = [
     efficiency: 98.3,
     warrantyYears: 10,
     priceToman: 41_000_000,
-    inStock: true,
+    inStock: false,
     summary:
       "هیبریدی تک‌فاز ۵ کیلوواتی هوآوی با راندمان بالا و اکوسیستم باتری LUNA؛ گارانتی ۱۰ ساله و پایش دقیق در اپلیکیشن FusionSolar.",
     highlights: [
@@ -396,7 +516,7 @@ export const inverters: ProductInput[] = [
     efficiency: 98.6,
     warrantyYears: 10,
     priceToman: 78_000_000,
-    inStock: true,
+    inStock: false,
     summary:
       "هیبریدی سه‌فاز ۱۰ کیلوواتی هوآوی با پشتیبانی از باتری ولتاژ بالا؛ برای ساختمان‌های اداری و خانه‌های بزرگ.",
     highlights: [
@@ -429,7 +549,7 @@ export const inverters: ProductInput[] = [
     efficiency: 98.4,
     warrantyYears: 10,
     priceToman: 47_000_000,
-    inStock: true,
+    inStock: false,
     summary:
       "نسخه ۶ کیلوواتی تک‌فاز هوآوی؛ توان بیشتر برای کولر گازی و بارهای خانگی سنگین با همان گارانتی ۱۰ ساله.",
     highlights: [
@@ -462,7 +582,7 @@ export const inverters: ProductInput[] = [
     efficiency: 97.6,
     warrantyYears: 5,
     priceToman: 52_000_000,
-    inStock: true,
+    inStock: false,
     summary:
       "هیبریدی تک‌فاز ۵ کیلوواتی گودوی با سوئیچینگ سریع به حالت پشتیبان و سازگاری با طیف گسترده باتری‌های ۴۸ ولت.",
     highlights: [
@@ -494,7 +614,7 @@ export const inverters: ProductInput[] = [
     efficiency: 98.2,
     warrantyYears: 5,
     priceToman: 92_000_000,
-    inStock: true,
+    inStock: false,
     summary:
       "هیبریدی سه‌فاز ۱۰ کیلوواتی گودوی با باتری ولتاژ بالا و بازده بالا؛ مناسب پروژه‌های تجاری کوچک.",
     highlights: [
@@ -526,7 +646,7 @@ export const inverters: ProductInput[] = [
     efficiency: 97.8,
     warrantyYears: 5,
     priceToman: 31_000_000,
-    inStock: true,
+    inStock: false,
     summary:
       "آنگرید ۵ کیلوواتی گودوی برای فروش برق به شبکه؛ بدون باتری، سبک و کم‌هزینه برای شروع.",
     highlights: [
@@ -558,7 +678,7 @@ export const inverters: ProductInput[] = [
     efficiency: 97.4,
     warrantyYears: 5,
     priceToman: 58_000_000,
-    inStock: true,
+    inStock: false,
     summary:
       "هیبریدی ۶ کیلوواتی سافار با بدنه یکپارچه و پشتیبانی از باتری ۴۸ ولت؛ نصب تمیز و پایش ساده با اپلیکیشن SolarMAN.",
     highlights: [
@@ -621,7 +741,7 @@ export const inverters: ProductInput[] = [
     efficiency: 97.2,
     warrantyYears: 5,
     priceToman: 19_500_000,
-    inStock: true,
+    inStock: false,
     summary:
       "آنگرید ۳ کیلوواتی اقتصادی سافار برای سیستم‌های کوچک روی بام؛ ساده، سبک و با گارانتی ۵ ساله.",
     highlights: [
@@ -716,7 +836,7 @@ export const inverters: ProductInput[] = [
     efficiency: 90,
     warrantyYears: 1,
     priceToman: 15_800_000,
-    inStock: true,
+    inStock: false,
     summary:
       "اینورتر آفگرید اقتصادی ۳ کیلوواتی ماست با ورودی ۲۴ ولت؛ گزینه ارزان برای روشنایی و بارهای سبک ویلا.",
     highlights: [
@@ -748,7 +868,7 @@ export const inverters: ProductInput[] = [
     efficiency: 92,
     warrantyYears: 2,
     priceToman: 27_500_000,
-    inStock: true,
+    inStock: false,
     summary:
       "آفگرید ۶٫۲ کیلوواتی ماست با شارژ MPPT داخلی و پشتیبانی از باتری ۴۸ ولت؛ توان کافی برای کولر و یخچال در ویلا.",
     highlights: [
@@ -779,7 +899,7 @@ export const inverters: ProductInput[] = [
     efficiency: 93,
     warrantyYears: 2,
     priceToman: 34_000_000,
-    inStock: true,
+    inStock: false,
     summary:
       "آفگرید ۶ کیلوواتی فلیسیتی با طراحی ساده و سازگاری خوب با باتری‌های لیتیوم ۴۸ ولت همان برند.",
     highlights: [
@@ -809,7 +929,7 @@ export const inverters: ProductInput[] = [
     efficiency: 98.2,
     warrantyYears: 5,
     priceToman: 33_000_000,
-    inStock: true,
+    inStock: false,
     summary:
       "آنگرید ۵ کیلوواتی سانگرو با راندمان بالا و بدنه سبک؛ برای بام‌های مسکونی و پروژه‌های کوچک تجاری.",
     highlights: [
@@ -871,7 +991,7 @@ export const inverters: ProductInput[] = [
     efficiency: 94,
     warrantyYears: 2,
     priceToman: 49_500_000,
-    inStock: true,
+    inStock: false,
     summary:
       "نسخه هیبریدی خانواده SPF با دو ردیاب MPPT و ورودی باتری ۴۸ ولت؛ هم به شبکه وصل می‌شود و هم در قطعی برق بار خانه را از باتری تغذیه می‌کند.",
     highlights: [
@@ -910,7 +1030,7 @@ export const inverters: ProductInput[] = [
     efficiency: 97.6,
     warrantyYears: 5,
     priceToman: 215_000_000,
-    inStock: true,
+    inStock: false,
     summary:
       "اینورتر هیبریدی سه‌فاز ۱۵ کیلوواتی با پشتیبانی از باتری لیتیوم کم‌ولتاژ؛ برای خانه‌های بزرگ و کسب‌وکارهای کوچک با بار سه‌فاز.",
     highlights: [
@@ -949,7 +1069,7 @@ export const inverters: ProductInput[] = [
     efficiency: 98,
     warrantyYears: 5,
     priceToman: 325_000_000,
-    inStock: true,
+    inStock: false,
     summary:
       "نسخه ۲۵ کیلوواتی سری WIT با ورودی PV تا ۵۰ کیلووات و باتری لیتیوم کم‌ولتاژ؛ مناسب بارهای سه‌فاز سنگین.",
     highlights: [
@@ -987,7 +1107,7 @@ export const inverters: ProductInput[] = [
     efficiency: 98.8,
     warrantyYears: 5,
     priceToman: 780_000_000,
-    inStock: true,
+    inStock: false,
     summary:
       "اینورتر آنگرید صد کیلوواتی با هشت ردیاب MPPT برای نیروگاه‌های تجاری و زمینی؛ راندمان تبدیل تا ۹۸٫۸ درصد.",
     highlights: [
@@ -1025,7 +1145,7 @@ export const inverters: ProductInput[] = [
     efficiency: 98.8,
     warrantyYears: 5,
     priceToman: 430_000_000,
-    inStock: true,
+    inStock: false,
     summary:
       "اینورتر آنگرید ۵۰ کیلوواتی سری MID با سه ردیاب MPPT؛ گزینه پرکاربرد سقف‌های صنعتی و نیروگاه‌های کوچک.",
     highlights: [
@@ -1064,7 +1184,7 @@ export const inverters: ProductInput[] = [
     efficiency: 97.6,
     warrantyYears: 5,
     priceToman: 168_000_000,
-    inStock: true,
+    inStock: false,
     summary:
       "اینورتر هیبریدی تک‌فاز ۱۲ کیلوواتی گرووات با ورودی باتری ۴۸ ولت و خروجی پشتیبان؛ مناسب خانه‌های بزرگ با بار تک‌فاز سنگین.",
     highlights: [
@@ -1104,7 +1224,7 @@ export const inverters: ProductInput[] = [
     efficiency: 98,
     warrantyYears: 5,
     priceToman: 275_000_000,
-    inStock: true,
+    inStock: false,
     summary:
       "نسخه ۲۰ کیلوواتی سری WIT برای بارهای سه‌فاز؛ با پشتیبانی باتری لیتیوم کم‌ولتاژ و ورودی PV تا ۴۰ کیلووات.",
     highlights: [
@@ -1143,7 +1263,7 @@ export const inverters: ProductInput[] = [
     efficiency: 98.8,
     warrantyYears: 10,
     priceToman: 890_000_000,
-    inStock: true,
+    inStock: false,
     summary:
       "اینورتر آنگرید ۱۱۵ کیلوواتی هوآوی برای نیروگاه‌های خورشیدی تجاری و صنعتی؛ با ده ردیاب MPPT و راندمان بالا.",
     highlights: [
@@ -1181,7 +1301,7 @@ export const inverters: ProductInput[] = [
     efficiency: 99,
     warrantyYears: 10,
     priceToman: 2_150_000_000,
-    inStock: true,
+    inStock: false,
     summary:
       "اینورتر آنگرید ۳۳۰ کیلوواتی سری SUN2000 برای نیروگاه‌های مقیاس بزرگ؛ طراحی ماژولار و راندمان ۹۹ درصد.",
     highlights: [
@@ -1220,7 +1340,7 @@ export const inverters: ProductInput[] = [
     efficiency: 98.6,
     warrantyYears: 5,
     priceToman: 1_180_000_000,
-    inStock: true,
+    inStock: false,
     summary:
       "اینورتر هیبریدی ۱۲۵ کیلوواتی کی‌استار برای پروژه‌های تجاری و صنعتی با باتری ولتاژ بالا؛ ترکیب مدیریت بار و ذخیره انرژی.",
     highlights: [
@@ -1258,7 +1378,7 @@ export const inverters: ProductInput[] = [
     efficiency: 98.8,
     warrantyYears: 5,
     priceToman: 760_000_000,
-    inStock: true,
+    inStock: false,
     summary:
       "اینورتر آنگرید ۱۲۵ کیلوواتی سری G کی‌استار با ده ردیاب MPPT؛ انتخاب اقتصادی برای نیروگاه‌های خورشیدی و سقف‌های صنعتی.",
     highlights: [
@@ -1297,7 +1417,7 @@ export const inverters: ProductInput[] = [
     efficiency: 97.6,
     warrantyYears: 5,
     priceToman: 62_000_000,
-    inStock: true,
+    inStock: false,
     summary:
       "اینورتر هیبریدی تک‌فاز ۶ کیلوواتی سولیس با پشتیبانی باتری ۴۸ ولت و ورودی PV مستقل؛ مناسب خانه‌های مسکونی.",
     highlights: [
@@ -1336,7 +1456,7 @@ export const inverters: ProductInput[] = [
     efficiency: 98,
     warrantyYears: 5,
     priceToman: 195_000_000,
-    inStock: true,
+    inStock: false,
     summary:
       "اینورتر هیبریدی سه‌فاز ۱۵ کیلوواتی سولیس با باتری ولتاژ بالا و دو MPPT؛ برای خانه‌های بزرگ و کسب‌وکارهای کوچک.",
     highlights: [
@@ -1374,7 +1494,7 @@ export const inverters: ProductInput[] = [
     efficiency: 99,
     warrantyYears: 5,
     priceToman: 1_480_000_000,
-    inStock: true,
+    inStock: false,
     summary:
       "اینورتر آنگرید ۲۷۵ کیلوواتی سولیس سری S6 برای نیروگاه‌های خورشیدی مقیاس بزرگ؛ با ۱۲ ردیاب MPPT و راندمان ۹۹ درصد.",
     highlights: [
@@ -1412,7 +1532,7 @@ export const inverters: ProductInput[] = [
     efficiency: 99,
     warrantyYears: 5,
     priceToman: 1_890_000_000,
-    inStock: true,
+    inStock: false,
     summary:
       "اینورتر آنگرید ۳۵۰ کیلوواتی سولیس برای بزرگ‌ترین پروژه‌های خورشیدی؛ طراحی سه‌فاز با راندمان ۹۹ درصد و ۱۲ ردیاب MPPT.",
     highlights: [
@@ -1450,7 +1570,7 @@ export const inverters: ProductInput[] = [
     efficiency: 98.9,
     warrantyYears: 5,
     priceToman: 780_000_000,
-    inStock: true,
+    inStock: false,
     summary:
       "اینورتر آنگرید ۱۲۵ کیلوواتی سانگرو با طراحی فشرده و راندمان بالا؛ مناسب نیروگاه‌های خورشیدی تجاری و سقف‌های صنعتی.",
     highlights: [

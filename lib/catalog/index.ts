@@ -31,7 +31,9 @@ function parseCatalog(inputs: ProductInput[]): Product[] {
   });
 }
 
-export const products: Product[] = parseCatalog([...inverters, ...batteries, ...panels]);
+export const products: Product[] = parseCatalog([...inverters, ...batteries, ...panels]).sort(
+  (a, b) => Number(b.inStock) - Number(a.inStock),
+);
 
 export const brands: Brand[] = brandList.map((brand) => brandSchema.parse(brand));
 

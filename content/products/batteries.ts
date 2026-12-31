@@ -13,7 +13,7 @@ export const batteries: ProductInput[] = [
     batteryVoltage: "۴۸ ولت",
     warrantyYears: 10,
     priceToman: 62_000_000,
-    inStock: true,
+    inStock: false,
     summary:
       "باتری LiFePO4 با ظرفیت ۴٫۸ کیلووات‌ساعت و بیش از ۶۰۰۰ چرخه؛ استاندارد شناخته‌شده سیستم‌های هیبریدی خانگی.",
     highlights: [
@@ -42,7 +42,7 @@ export const batteries: ProductInput[] = [
     batteryVoltage: "۴۸ ولت",
     warrantyYears: 10,
     priceToman: 44_000_000,
-    inStock: true,
+    inStock: false,
     summary:
       "نسخه ۳٫۵۵ کیلووات‌ساعتی پایلون‌تک برای سیستم‌های کوچک‌تر؛ همان شیمی و ارتباط، با وزن و قیمت کمتر.",
     highlights: [
@@ -70,7 +70,7 @@ export const batteries: ProductInput[] = [
     batteryVoltage: "۴۸ ولت",
     warrantyYears: 5,
     priceToman: 38_500_000,
-    inStock: true,
+    inStock: false,
     summary:
       "باتری ۵٫۱۲ کیلووات‌ساعتی فلیسیتی با ۱۰۰ آمپر جریان پیوسته؛ قیمت مناسب و سازگاری با اینورترهای آفگرید رایج.",
     highlights: [
@@ -98,7 +98,7 @@ export const batteries: ProductInput[] = [
     batteryVoltage: "۴۸ ولت",
     warrantyYears: 10,
     priceToman: 46_000_000,
-    inStock: true,
+    inStock: false,
     summary:
       "باتری ۵٫۱ کیلووات‌ساعتی دایو با BMS هماهنگ با اینورترهای همان برند؛ کمترین دردسر سازگاری برای سیستم دایو.",
     highlights: [
@@ -154,7 +154,7 @@ export const batteries: ProductInput[] = [
     batteryVoltage: "۵۱٫۲ ولت",
     warrantyYears: 5,
     priceToman: 78_000_000,
-    inStock: true,
+    inStock: false,
     summary:
       "باتری ۱۰٫۲۴ کیلووات‌ساعتی ماست با ۲۰۰ آمپر ساعت؛ ظرفیت بالا برای خانه‌هایی که چند ساعت قطعی را باید پوشش دهند.",
     highlights: [
@@ -182,7 +182,7 @@ export const batteries: ProductInput[] = [
     batteryVoltage: "ولتاژ بالا",
     warrantyYears: 10,
     priceToman: 34_000_000,
-    inStock: true,
+    inStock: false,
     summary:
       "ماژول باتری ۲٫۵۶ کیلووات‌ساعتی گرووات برای سیستم‌های ولتاژ بالا SPH؛ قابل ترکیب تا ۲۰ کیلووات‌ساعت.",
     highlights: [
@@ -210,7 +210,7 @@ export const batteries: ProductInput[] = [
     batteryVoltage: "ولتاژ بالا",
     warrantyYears: 10,
     priceToman: 55_000_000,
-    inStock: true,
+    inStock: false,
     summary:
       "باتری ۵ کیلووات‌ساعتی گودوی برای اینورترهای هیبریدی ET؛ طراحی باریک دیواری و ارتباط یکپارچه.",
     highlights: [
@@ -238,7 +238,7 @@ export const batteries: ProductInput[] = [
     batteryVoltage: "۵۱٫۲ ولت",
     warrantyYears: 10,
     priceToman: 94_000_000,
-    inStock: true,
+    inStock: false,
     summary:
       "باتری LiFePO4 پنج کیلووات‌ساعتی گرووات با عمق تخلیه ۹۸ درصد و بیش از ۶۰۰۰ چرخه؛ جفت استاندارد اینورترهای هیبریدی کم‌ولتاژ گرووات.",
     highlights: [
@@ -273,7 +273,7 @@ export const batteries: ProductInput[] = [
     batteryVoltage: "۵۱٫۲ ولت",
     warrantyYears: 10,
     priceToman: 258_000_000,
-    inStock: true,
+    inStock: false,
     summary:
       "باتری ۱۶ کیلووات‌ساعتی گرووات با ظرفیت قابل استفاده ۱۵٫۳ کیلووات‌ساعت؛ برای پوشش مصرف شب خانه‌های بزرگ و کسب‌وکارهای کوچک.",
     highlights: [

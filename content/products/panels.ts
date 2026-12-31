@@ -13,7 +13,7 @@ export const panels: ProductInput[] = [
     moduleEfficiency: 22.5,
     warrantyYears: 25,
     priceToman: 8_900_000,
-    inStock: true,
+    inStock: false,
     summary:
       "پنل مونوکریستال ۴۴۰ واتی لانگی با سلول‌های HPBC؛ راندمان بالا و عملکرد خوب در نور کم و دمای بالا.",
     highlights: [
@@ -42,7 +42,7 @@ export const panels: ProductInput[] = [
     moduleEfficiency: 22.6,
     warrantyYears: 25,
     priceToman: 11_200_000,
-    inStock: true,
+    inStock: false,
     summary:
       "پنل ۵۸۵ واتی دوطرفه JA Solar با سلول‌های N-type؛ توان بالا و هزینه کمتر به ازای هر وات برای پروژه‌های بزرگ.",
     highlights: [
@@ -70,7 +70,7 @@ export const panels: ProductInput[] = [
     moduleEfficiency: 22.3,
     warrantyYears: 25,
     priceToman: 8_700_000,
-    inStock: true,
+    inStock: false,
     summary:
       "پنل ۴۴۰ واتی ترینا با فناوری i-TOPCon؛ گزینه متعادل قیمت و کارایی برای بام‌های مسکونی.",
     highlights: [
@@ -98,7 +98,7 @@ export const panels: ProductInput[] = [
     moduleEfficiency: 22.5,
     warrantyYears: 25,
     priceToman: 9_100_000,
-    inStock: true,
+    inStock: false,
     summary:
       "پنل ۴۵۰ واتی کانادین سولار با سلول‌های نصف‌بریده و تحمل بالا در دمای کویر؛ مناسب اقلیم ایران.",
     highlights: [
@@ -126,7 +126,7 @@ export const panels: ProductInput[] = [
     moduleEfficiency: 22.1,
     warrantyYears: 25,
     priceToman: 11_600_000,
-    inStock: true,
+    inStock: false,
     summary:
       "پنل ۵۷۰ واتی لانگی با ابعاد بزرگ‌تر و توان بالا؛ کاهش تعداد پنل و هزینه نصب در پروژه‌های صنعتی.",
     highlights: [
@@ -154,7 +154,7 @@ export const panels: ProductInput[] = [
     moduleEfficiency: 22,
     warrantyYears: 25,
     priceToman: 8_300_000,
-    inStock: true,
+    inStock: false,
     summary:
       "پنل ۴۳۰ واتی JA Solar با ابعاد جمع‌وجور؛ مناسب بام‌های محدود و نصب راحت‌تر روی سازه‌های سبک.",
     highlights: [
@@ -182,7 +182,7 @@ export const panels: ProductInput[] = [
     moduleEfficiency: 23.3,
     warrantyYears: 25,
     priceToman: 9_900_000,
-    inStock: true,
+    inStock: false,
     summary:
       "پنل ۷۲۵ واتی JA Solar با سلول N-Type n-Bycium+ و ساختار دوطرفه؛ توان بالا در ابعاد یکسان و مناسب نیروگاه‌های بزرگ.",
     highlights: [
@@ -219,7 +219,7 @@ export const panels: ProductInput[] = [
     moduleEfficiency: 23,
     warrantyYears: 25,
     priceToman: 9_600_000,
-    inStock: true,
+    inStock: false,
     summary:
       "پنل ۷۱۵ واتی ترینا سری Vertex N با شیشه دوطرفه؛ گزینه رایج نیروگاه‌های صنعتی با دوام بالا و گارانتی توان ۲۵ ساله.",
     highlights: [

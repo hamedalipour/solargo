@@ -2,6 +2,22 @@ import type { Brand } from "@/lib/catalog/schema";
 
 export const brandList: Brand[] = [
   {
+    slug: "kaco",
+    name: "کاکو",
+    latinName: "KACO",
+    country: "آلمان",
+    foundedYear: 1985,
+    accent: "#0b3d91",
+    description:
+      "کاکو (KACO new energy) سازنده آلمانی اینورترهای خورشیدی سری blueplanet برای سیستم‌های خانگی و صنعتی است؛ عاملیت فروش شرکت کاکو آلمان در ایران.",
+    strengths: [
+      "ساخت آلمان با کیفیت صنعتی",
+      "سری blueplanet برای خانگی تا نیروگاهی",
+      "عاملیت فروش در ایران",
+    ],
+    serviceNote: "گارانتی و خدمات پس از فروش از طریق عاملیت فروش کاکو در ایران.",
+  },
+  {
     slug: "growatt",
     name: "گرووات",
     latinName: "Growatt",

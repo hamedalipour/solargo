@@ -155,7 +155,7 @@ export default async function ProductPage({ params }: { params: Promise<{ slug: 
                 className={`h-1.5 w-1.5 rounded-full ${product.inStock ? "bg-accent" : "bg-warm"}`}
                 aria-hidden="true"
               />
-              {product.inStock ? "موجود در انبار" : "قابل سفارش (پیش‌فروش)"}
+              {product.inStock ? "موجود در انبار" : "ناموجود"}
             </span>
           </div>
 
