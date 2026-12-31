@@ -194,61 +194,6 @@ export default function HomePage() {
         </dl>
       </section>
 
-      <section className="container-page pt-14 md:pt-20" aria-labelledby="shelves-heading">
-        <div className="flex flex-wrap items-end justify-between gap-4">
-          <div>
-            <p className="eyebrow">دسته‌بندی</p>
-            <h2 id="shelves-heading" className="mt-3 text-h2 font-extrabold">
-              از کدام قفسه شروع می‌کنی؟
-            </h2>
-          </div>
-          <p className="max-w-xs text-sm leading-7 text-muted">
-            هر دسته قیمت شروع و تعداد مدل را نشان می‌دهد تا بدون باز کردن صفحه‌ها مقایسه کنی.
-          </p>
-        </div>
-
-        <div className="mt-8 grid gap-4 md:grid-cols-3">
-          {shelves.map((shelf) => {
-            const range = priceRange(shelf.category);
-            const count = products.filter((product) => product.category === shelf.category).length;
-            return (
-              <Link
-                key={shelf.href}
-                href={shelf.href}
-                className="group flex flex-col rounded-[var(--radius-card)] border border-line transition-colors hover:border-line-strong hover:bg-paper/40"
-              >
-                <div className="relative overflow-hidden rounded-t-[var(--radius-card)] bg-paper p-5">
-                  <span className="num absolute start-5 top-5 text-2xs font-semibold text-muted-soft">
-                    {shelf.index}
-                  </span>
-                  <Image
-                    src={shelf.image.src}
-                    alt={shelf.image.alt}
-                    width={768}
-                    height={768}
-                    sizes="(max-width: 768px) 90vw, 30vw"
-                    className="mx-auto aspect-[4/3] w-full max-w-[16rem] object-contain mix-blend-multiply transition-transform duration-[420ms] ease-out group-hover:scale-[1.04]"
-                  />
-                </div>
-                <div className="flex flex-1 flex-col p-5">
-                  <div className="flex items-center justify-between gap-2">
-                    <h3 className="text-h3 font-bold">{shelf.title}</h3>
-                    <ArrowLeft
-                      className="h-4 w-4 text-muted-soft transition-transform duration-200 group-hover:-translate-x-1 group-hover:text-accent"
-                      aria-hidden="true"
-                    />
-                  </div>
-                  <p className="mt-1.5 text-sm leading-7 text-muted">{shelf.note}</p>
-                  <p className="mt-auto flex items-baseline justify-between gap-2 border-t border-line pt-3.5 text-2xs">
-                    <span className="text-muted">{formatNumber(count)} مدل</span>
-                    <span className="num font-bold text-ink">از {formatToman(range.min)}</span>
-                  </p>
-                </div>
-              </Link>
-            );
-          })}
-        </div>
-      </section>
 
       <section className="container-page pt-16 md:pt-20" aria-labelledby="featured-heading">
         <div className="flex flex-wrap items-end justify-between gap-4 border-b border-line pb-5">
