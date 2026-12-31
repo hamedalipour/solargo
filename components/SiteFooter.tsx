@@ -20,7 +20,7 @@ const policyLinks = [
   { href: "/shipping", label: "ارسال و تحویل" },
   { href: "/returns", label: "شرایط بازگشت کالا" },
   { href: "/faq", label: "سوالات متداول" },
-  { href: "/about", label: "درباره Solar Go" },
+  { href: "/about", label: "درباره ماندگار انرژی تابان" },
 ];
 
 export function SiteFooter() {

@@ -27,7 +27,7 @@ export default async function ProductOpengraphImage({
   const { regular, bold } = await loadVazirmatn();
 
   const title = product?.title ?? "محصول خورشیدی";
-  const brand = product ? brandName(product.brand) : "Solar Go";
+  const brand = product ? brandName(product.brand) : "ماندگار انرژی تابان";
   const price = product ? formatToman(product.priceToman) : "";
   const spec = product ? primarySpec(product) : "";
 
@@ -68,7 +68,7 @@ export default async function ProductOpengraphImage({
             >
               <div style={{ width: 14, height: 14, borderRadius: 999, backgroundColor: "#f7f6f2" }} />
             </div>
-            <FaLine text="Solar Go" fontSize={26} color={heading} fontWeight={700} width={150} gap={8} />
+            <FaLine text="ماندگار انرژی تابان" fontSize={26} color={heading} fontWeight={700} width={150} gap={8} />
           </div>
         </div>
 

@@ -7,7 +7,7 @@ import { breadcrumbJsonLd, JsonLd, organizationJsonLd } from "@/lib/jsonld";
 import { pageMetadata } from "@/lib/seo";
 
 export const metadata = pageMetadata({
-  title: "تماس با Solar Go؛ مشاوره خرید اینورتر خورشیدی",
+  title: "تماس با ماندگار انرژی تابان؛ مشاوره خرید اینورتر خورشیدی",
   description: `تلفن، واتساپ، تلگرام، بله، ایمیل و آدرس ${site.name}. مشاوره فنی رایگان پیش از خرید اینورتر، باتری و پنل خورشیدی. ${site.hours}.`,
   path: "/contact",
 });

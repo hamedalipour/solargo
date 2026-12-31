@@ -325,11 +325,11 @@ export default function HomePage() {
               className="aspect-[4/3] w-full object-cover"
             />
             <p className="gallery-label m-0 border-t-0 px-5 py-3">
-              <span>نمونهٔ نصب پشت‌بام · Solar Go</span>
+              <span>نمونهٔ نصب پشت‌بام · ماندگار انرژی تابان</span>
             </p>
           </div>
           <div>
-            <p className="eyebrow">چرا Solar Go</p>
+            <p className="eyebrow">چرا ماندگار انرژی تابان</p>
             <h2 id="trust-heading" className="mt-3 text-h2 font-extrabold">
               حتی یک مدل بدون عکس واقعی نمی‌فروشیم
             </h2>
